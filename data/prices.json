@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:55:28.863545Z",
+  "last_updated": "2026-12-18T21:24:26.362828Z",
   "ticker": "AR",
   "stocks": {
     "AR": {
@@ -8282,14 +8282,14 @@
         "trades": []
       },
       "nbbo": {
-        "timestamp": 1797616515,
-        "current": 32.74,
-        "open": 32.355,
+        "timestamp": 1797627600,
+        "current": 32.71,
+        "open": 32.34,
         "high": 32.97,
         "low": 32.3,
         "prev_close": 32.36,
-        "change": 0.38,
-        "change_pct": 1.1743
+        "change": 0.35,
+        "change_pct": 1.0816
       }
     }
   }
