@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-23T00:00:49.464300Z",
+  "last_updated": "2026-12-23T19:23:07.259584Z",
   "ticker": "AR",
   "stocks": {
     "AR": {
       "ohlcv": {
-        "open": 33,
-        "high": 33.075,
-        "low": 32.555,
-        "close": 32.76,
-        "volume": 4923133.0,
-        "vwap": 32.7753
+        "open": 33.32,
+        "high": 34.17,
+        "low": 33.045,
+        "close": 33.73,
+        "volume": 4153634.0,
+        "vwap": 33.7669
       },
       "minute_bars": {
-        "total_bars": 402,
+        "total_bars": 801,
         "bars": [
           {
             "timestamp": 1797846240000,
@@ -4033,6 +4033,3996 @@
             "volume": 148,
             "vwap": 32.6,
             "trades": 1
+          },
+          {
+            "timestamp": 1797932160000,
+            "open": 32.8,
+            "high": 32.8,
+            "low": 32.8,
+            "close": 32.8,
+            "volume": 256,
+            "vwap": 32.8,
+            "trades": 3
+          },
+          {
+            "timestamp": 1797940800000,
+            "open": 33,
+            "high": 33.18,
+            "low": 33,
+            "close": 33.18,
+            "volume": 1879,
+            "vwap": 33.1082,
+            "trades": 2
+          },
+          {
+            "timestamp": 1797941040000,
+            "open": 33.055,
+            "high": 33.055,
+            "low": 33.055,
+            "close": 33.055,
+            "volume": 256,
+            "vwap": 33.0357,
+            "trades": 2
+          },
+          {
+            "timestamp": 1797944460000,
+            "open": 33.29,
+            "high": 33.29,
+            "low": 33.165,
+            "close": 33.165,
+            "volume": 593,
+            "vwap": 33.2367,
+            "trades": 7
+          },
+          {
+            "timestamp": 1797946320000,
+            "open": 33.25,
+            "high": 33.25,
+            "low": 33.25,
+            "close": 33.25,
+            "volume": 550,
+            "vwap": 33.25,
+            "trades": 9
+          },
+          {
+            "timestamp": 1797947100000,
+            "open": 33.25,
+            "high": 33.25,
+            "low": 33.25,
+            "close": 33.25,
+            "volume": 750,
+            "vwap": 33.25,
+            "trades": 2
+          },
+          {
+            "timestamp": 1797949440000,
+            "open": 33.3678,
+            "high": 33.3678,
+            "low": 33.3678,
+            "close": 33.3678,
+            "volume": 100,
+            "vwap": 33.3678,
+            "trades": 1
+          },
+          {
+            "timestamp": 1797949800000,
+            "open": 33.32,
+            "high": 33.38,
+            "low": 33.27,
+            "close": 33.2888,
+            "volume": 33798.576606,
+            "vwap": 33.32,
+            "trades": 56
+          },
+          {
+            "timestamp": 1797949860000,
+            "open": 33.324,
+            "high": 33.385,
+            "low": 33.18,
+            "close": 33.18,
+            "volume": 4659.9647,
+            "vwap": 33.3025,
+            "trades": 61
+          },
+          {
+            "timestamp": 1797949920000,
+            "open": 33.13,
+            "high": 33.165,
+            "low": 33.045,
+            "close": 33.135,
+            "volume": 2804.390148,
+            "vwap": 33.1222,
+            "trades": 44
+          },
+          {
+            "timestamp": 1797949980000,
+            "open": 33.12,
+            "high": 33.12,
+            "low": 33.085,
+            "close": 33.09,
+            "volume": 2460.914879,
+            "vwap": 33.1041,
+            "trades": 37
+          },
+          {
+            "timestamp": 1797950040000,
+            "open": 33.09,
+            "high": 33.1325,
+            "low": 33.089,
+            "close": 33.11,
+            "volume": 4941.05476,
+            "vwap": 33.1012,
+            "trades": 51
+          },
+          {
+            "timestamp": 1797950100000,
+            "open": 33.13,
+            "high": 33.16,
+            "low": 33.12,
+            "close": 33.16,
+            "volume": 2645.7072,
+            "vwap": 33.1426,
+            "trades": 33
+          },
+          {
+            "timestamp": 1797950160000,
+            "open": 33.16,
+            "high": 33.19,
+            "low": 33.09,
+            "close": 33.12,
+            "volume": 4260.059,
+            "vwap": 33.141,
+            "trades": 72
+          },
+          {
+            "timestamp": 1797950220000,
+            "open": 33.085,
+            "high": 33.145,
+            "low": 33.07,
+            "close": 33.145,
+            "volume": 4437.060403,
+            "vwap": 33.1094,
+            "trades": 59
+          },
+          {
+            "timestamp": 1797950280000,
+            "open": 33.145,
+            "high": 33.15,
+            "low": 33.12,
+            "close": 33.12,
+            "volume": 3284.29585,
+            "vwap": 33.1428,
+            "trades": 21
+          },
+          {
+            "timestamp": 1797950340000,
+            "open": 33.16,
+            "high": 33.335,
+            "low": 33.16,
+            "close": 33.335,
+            "volume": 9626.513599,
+            "vwap": 33.2282,
+            "trades": 103
+          },
+          {
+            "timestamp": 1797950400000,
+            "open": 33.37,
+            "high": 33.42,
+            "low": 33.365,
+            "close": 33.375,
+            "volume": 5957.2995,
+            "vwap": 33.3772,
+            "trades": 77
+          },
+          {
+            "timestamp": 1797950460000,
+            "open": 33.38,
+            "high": 33.405,
+            "low": 33.37,
+            "close": 33.4,
+            "volume": 8478,
+            "vwap": 33.3832,
+            "trades": 72
+          },
+          {
+            "timestamp": 1797950520000,
+            "open": 33.4,
+            "high": 33.525,
+            "low": 33.4,
+            "close": 33.525,
+            "volume": 11586.96741,
+            "vwap": 33.4492,
+            "trades": 149
+          },
+          {
+            "timestamp": 1797950580000,
+            "open": 33.51,
+            "high": 33.515,
+            "low": 33.44,
+            "close": 33.45,
+            "volume": 4647,
+            "vwap": 33.4701,
+            "trades": 59
+          },
+          {
+            "timestamp": 1797950640000,
+            "open": 33.46,
+            "high": 33.495,
+            "low": 33.46,
+            "close": 33.48,
+            "volume": 3222.37565,
+            "vwap": 33.4692,
+            "trades": 38
+          },
+          {
+            "timestamp": 1797950700000,
+            "open": 33.475,
+            "high": 33.5,
+            "low": 33.475,
+            "close": 33.49,
+            "volume": 2352,
+            "vwap": 33.4782,
+            "trades": 62
+          },
+          {
+            "timestamp": 1797950760000,
+            "open": 33.5,
+            "high": 33.5,
+            "low": 33.49,
+            "close": 33.495,
+            "volume": 1055,
+            "vwap": 33.4922,
+            "trades": 21
+          },
+          {
+            "timestamp": 1797950820000,
+            "open": 33.51,
+            "high": 33.58,
+            "low": 33.47,
+            "close": 33.525,
+            "volume": 6885.97482,
+            "vwap": 33.5119,
+            "trades": 84
+          },
+          {
+            "timestamp": 1797950880000,
+            "open": 33.545,
+            "high": 33.58,
+            "low": 33.54,
+            "close": 33.58,
+            "volume": 6543.20855,
+            "vwap": 33.5579,
+            "trades": 88
+          },
+          {
+            "timestamp": 1797950940000,
+            "open": 33.58,
+            "high": 33.59,
+            "low": 33.55,
+            "close": 33.555,
+            "volume": 6722.34508,
+            "vwap": 33.5679,
+            "trades": 86
+          },
+          {
+            "timestamp": 1797951000000,
+            "open": 33.57,
+            "high": 33.6,
+            "low": 33.55,
+            "close": 33.59,
+            "volume": 3545.02978,
+            "vwap": 33.5661,
+            "trades": 96
+          },
+          {
+            "timestamp": 1797951060000,
+            "open": 33.59,
+            "high": 33.65,
+            "low": 33.59,
+            "close": 33.635,
+            "volume": 33566,
+            "vwap": 33.6191,
+            "trades": 72
+          },
+          {
+            "timestamp": 1797951120000,
+            "open": 33.6207,
+            "high": 33.66,
+            "low": 33.62,
+            "close": 33.65,
+            "volume": 6300.417,
+            "vwap": 33.6358,
+            "trades": 91
+          },
+          {
+            "timestamp": 1797951180000,
+            "open": 33.6401,
+            "high": 33.655,
+            "low": 33.64,
+            "close": 33.64,
+            "volume": 5605,
+            "vwap": 33.6352,
+            "trades": 47
+          },
+          {
+            "timestamp": 1797951240000,
+            "open": 33.64,
+            "high": 33.64,
+            "low": 33.6,
+            "close": 33.6,
+            "volume": 2807,
+            "vwap": 33.6279,
+            "trades": 52
+          },
+          {
+            "timestamp": 1797951300000,
+            "open": 33.595,
+            "high": 33.615,
+            "low": 33.565,
+            "close": 33.5801,
+            "volume": 8262.418531,
+            "vwap": 33.5895,
+            "trades": 75
+          },
+          {
+            "timestamp": 1797951360000,
+            "open": 33.57,
+            "high": 33.64,
+            "low": 33.57,
+            "close": 33.64,
+            "volume": 7753.0038,
+            "vwap": 33.5949,
+            "trades": 128
+          },
+          {
+            "timestamp": 1797951420000,
+            "open": 33.66,
+            "high": 33.67,
+            "low": 33.62,
+            "close": 33.64,
+            "volume": 17829.32934,
+            "vwap": 33.6435,
+            "trades": 192
+          },
+          {
+            "timestamp": 1797951480000,
+            "open": 33.62,
+            "high": 33.65,
+            "low": 33.61,
+            "close": 33.65,
+            "volume": 6723,
+            "vwap": 33.6269,
+            "trades": 95
+          },
+          {
+            "timestamp": 1797951540000,
+            "open": 33.645,
+            "high": 33.6715,
+            "low": 33.62,
+            "close": 33.6715,
+            "volume": 6041,
+            "vwap": 33.6362,
+            "trades": 107
+          },
+          {
+            "timestamp": 1797951600000,
+            "open": 33.68,
+            "high": 33.705,
+            "low": 33.6701,
+            "close": 33.6701,
+            "volume": 9055.850702,
+            "vwap": 33.6861,
+            "trades": 111
+          },
+          {
+            "timestamp": 1797951660000,
+            "open": 33.7,
+            "high": 33.73,
+            "low": 33.7,
+            "close": 33.73,
+            "volume": 2356,
+            "vwap": 33.7127,
+            "trades": 62
+          },
+          {
+            "timestamp": 1797951720000,
+            "open": 33.73,
+            "high": 33.7363,
+            "low": 33.675,
+            "close": 33.69,
+            "volume": 11422.25706,
+            "vwap": 33.6998,
+            "trades": 158
+          },
+          {
+            "timestamp": 1797951780000,
+            "open": 33.697811,
+            "high": 33.72,
+            "low": 33.68,
+            "close": 33.69,
+            "volume": 25121,
+            "vwap": 33.6966,
+            "trades": 280
+          },
+          {
+            "timestamp": 1797951840000,
+            "open": 33.68,
+            "high": 33.73,
+            "low": 33.675,
+            "close": 33.73,
+            "volume": 7952.46234,
+            "vwap": 33.6959,
+            "trades": 129
+          },
+          {
+            "timestamp": 1797951900000,
+            "open": 33.74,
+            "high": 33.84,
+            "low": 33.74,
+            "close": 33.84,
+            "volume": 7528,
+            "vwap": 33.7934,
+            "trades": 130
+          },
+          {
+            "timestamp": 1797951960000,
+            "open": 33.83,
+            "high": 33.855,
+            "low": 33.83,
+            "close": 33.85,
+            "volume": 6900,
+            "vwap": 33.8302,
+            "trades": 103
+          },
+          {
+            "timestamp": 1797952020000,
+            "open": 33.86,
+            "high": 33.93,
+            "low": 33.86,
+            "close": 33.93,
+            "volume": 2946.147318,
+            "vwap": 33.8852,
+            "trades": 76
+          },
+          {
+            "timestamp": 1797952080000,
+            "open": 33.94,
+            "high": 34.005,
+            "low": 33.94,
+            "close": 34,
+            "volume": 12939,
+            "vwap": 33.9807,
+            "trades": 149
+          },
+          {
+            "timestamp": 1797952140000,
+            "open": 33.99,
+            "high": 34.005,
+            "low": 33.98,
+            "close": 33.9844,
+            "volume": 5854.5604,
+            "vwap": 33.9891,
+            "trades": 121
+          },
+          {
+            "timestamp": 1797952200000,
+            "open": 34.01,
+            "high": 34.0465,
+            "low": 34.01,
+            "close": 34.02,
+            "volume": 16549.112055,
+            "vwap": 34.0303,
+            "trades": 235
+          },
+          {
+            "timestamp": 1797952260000,
+            "open": 34.02,
+            "high": 34.05,
+            "low": 34.02,
+            "close": 34.04,
+            "volume": 9641.96,
+            "vwap": 34.0323,
+            "trades": 116
+          },
+          {
+            "timestamp": 1797952320000,
+            "open": 34.05,
+            "high": 34.09,
+            "low": 34.05,
+            "close": 34.06,
+            "volume": 9425,
+            "vwap": 34.0636,
+            "trades": 142
+          },
+          {
+            "timestamp": 1797952380000,
+            "open": 34.07,
+            "high": 34.095,
+            "low": 34.055,
+            "close": 34.08,
+            "volume": 15067.22736,
+            "vwap": 34.0813,
+            "trades": 141
+          },
+          {
+            "timestamp": 1797952440000,
+            "open": 34.09,
+            "high": 34.115,
+            "low": 34.06,
+            "close": 34.115,
+            "volume": 6183,
+            "vwap": 34.0897,
+            "trades": 78
+          },
+          {
+            "timestamp": 1797952500000,
+            "open": 34.11,
+            "high": 34.12,
+            "low": 34.09,
+            "close": 34.11,
+            "volume": 5758,
+            "vwap": 34.1024,
+            "trades": 106
+          },
+          {
+            "timestamp": 1797952560000,
+            "open": 34.11,
+            "high": 34.11,
+            "low": 34.07,
+            "close": 34.09,
+            "volume": 5940,
+            "vwap": 34.0911,
+            "trades": 91
+          },
+          {
+            "timestamp": 1797952620000,
+            "open": 34.1,
+            "high": 34.11,
+            "low": 34.05,
+            "close": 34.06,
+            "volume": 8748,
+            "vwap": 34.0819,
+            "trades": 144
+          },
+          {
+            "timestamp": 1797952680000,
+            "open": 34.06,
+            "high": 34.095,
+            "low": 34.06,
+            "close": 34.095,
+            "volume": 33402.14722,
+            "vwap": 34.0834,
+            "trades": 142
+          },
+          {
+            "timestamp": 1797952740000,
+            "open": 34.1,
+            "high": 34.17,
+            "low": 34.1,
+            "close": 34.11,
+            "volume": 11714.613154,
+            "vwap": 34.1338,
+            "trades": 176
+          },
+          {
+            "timestamp": 1797952800000,
+            "open": 34.12,
+            "high": 34.12,
+            "low": 34.075,
+            "close": 34.085,
+            "volume": 5410,
+            "vwap": 34.0976,
+            "trades": 109
+          },
+          {
+            "timestamp": 1797952860000,
+            "open": 34.09,
+            "high": 34.095,
+            "low": 34.08,
+            "close": 34.09,
+            "volume": 11836.25394,
+            "vwap": 34.0887,
+            "trades": 110
+          },
+          {
+            "timestamp": 1797952920000,
+            "open": 34.0916,
+            "high": 34.0916,
+            "low": 34.07,
+            "close": 34.07,
+            "volume": 5196,
+            "vwap": 34.0787,
+            "trades": 93
+          },
+          {
+            "timestamp": 1797952980000,
+            "open": 34.06,
+            "high": 34.06,
+            "low": 33.98,
+            "close": 33.995,
+            "volume": 13424,
+            "vwap": 34.0093,
+            "trades": 198
+          },
+          {
+            "timestamp": 1797953040000,
+            "open": 34,
+            "high": 34,
+            "low": 33.94,
+            "close": 33.97,
+            "volume": 17959,
+            "vwap": 33.9823,
+            "trades": 223
+          },
+          {
+            "timestamp": 1797953100000,
+            "open": 33.96,
+            "high": 33.97,
+            "low": 33.94,
+            "close": 33.95,
+            "volume": 10985,
+            "vwap": 33.956,
+            "trades": 128
+          },
+          {
+            "timestamp": 1797953160000,
+            "open": 33.97,
+            "high": 33.975,
+            "low": 33.94,
+            "close": 33.94,
+            "volume": 13907,
+            "vwap": 33.9583,
+            "trades": 161
+          },
+          {
+            "timestamp": 1797953220000,
+            "open": 33.9604,
+            "high": 33.99,
+            "low": 33.96,
+            "close": 33.985,
+            "volume": 22618.0001,
+            "vwap": 33.9821,
+            "trades": 216
+          },
+          {
+            "timestamp": 1797953280000,
+            "open": 33.985,
+            "high": 33.99,
+            "low": 33.95,
+            "close": 33.955,
+            "volume": 7922,
+            "vwap": 33.9717,
+            "trades": 102
+          },
+          {
+            "timestamp": 1797953340000,
+            "open": 33.9582,
+            "high": 33.96,
+            "low": 33.93,
+            "close": 33.93,
+            "volume": 8773,
+            "vwap": 33.9489,
+            "trades": 125
+          },
+          {
+            "timestamp": 1797953400000,
+            "open": 33.9284,
+            "high": 33.955,
+            "low": 33.9284,
+            "close": 33.955,
+            "volume": 11142.423394,
+            "vwap": 33.9409,
+            "trades": 125
+          },
+          {
+            "timestamp": 1797953460000,
+            "open": 33.955,
+            "high": 33.955,
+            "low": 33.91,
+            "close": 33.92,
+            "volume": 80745.29458,
+            "vwap": 33.9308,
+            "trades": 282
+          },
+          {
+            "timestamp": 1797953520000,
+            "open": 33.925,
+            "high": 33.93,
+            "low": 33.905,
+            "close": 33.93,
+            "volume": 11375,
+            "vwap": 33.9215,
+            "trades": 160
+          },
+          {
+            "timestamp": 1797953580000,
+            "open": 33.94,
+            "high": 34.085,
+            "low": 33.94,
+            "close": 34.04,
+            "volume": 17692,
+            "vwap": 34.0339,
+            "trades": 223
+          },
+          {
+            "timestamp": 1797953640000,
+            "open": 34.04,
+            "high": 34.04,
+            "low": 33.98,
+            "close": 33.98,
+            "volume": 2468,
+            "vwap": 34.022,
+            "trades": 55
+          },
+          {
+            "timestamp": 1797953700000,
+            "open": 34,
+            "high": 34,
+            "low": 33.99,
+            "close": 33.99,
+            "volume": 2135,
+            "vwap": 33.9946,
+            "trades": 41
+          },
+          {
+            "timestamp": 1797953760000,
+            "open": 33.99,
+            "high": 34.01,
+            "low": 33.97,
+            "close": 33.97,
+            "volume": 4958,
+            "vwap": 33.9955,
+            "trades": 89
+          },
+          {
+            "timestamp": 1797953820000,
+            "open": 33.95,
+            "high": 33.96,
+            "low": 33.94,
+            "close": 33.95,
+            "volume": 4305.294,
+            "vwap": 33.9577,
+            "trades": 59
+          },
+          {
+            "timestamp": 1797953880000,
+            "open": 33.94,
+            "high": 33.95,
+            "low": 33.91,
+            "close": 33.91,
+            "volume": 9433,
+            "vwap": 33.9292,
+            "trades": 126
+          },
+          {
+            "timestamp": 1797953940000,
+            "open": 33.91,
+            "high": 33.94,
+            "low": 33.91,
+            "close": 33.94,
+            "volume": 5409,
+            "vwap": 33.9247,
+            "trades": 57
+          },
+          {
+            "timestamp": 1797954000000,
+            "open": 33.94,
+            "high": 33.94,
+            "low": 33.93,
+            "close": 33.935,
+            "volume": 5250.008,
+            "vwap": 33.9391,
+            "trades": 65
+          },
+          {
+            "timestamp": 1797954060000,
+            "open": 33.935,
+            "high": 33.96,
+            "low": 33.935,
+            "close": 33.96,
+            "volume": 2131,
+            "vwap": 33.9488,
+            "trades": 37
+          },
+          {
+            "timestamp": 1797954120000,
+            "open": 33.955,
+            "high": 34,
+            "low": 33.95,
+            "close": 33.98,
+            "volume": 6125,
+            "vwap": 33.979,
+            "trades": 87
+          },
+          {
+            "timestamp": 1797954180000,
+            "open": 33.98,
+            "high": 33.98,
+            "low": 33.965,
+            "close": 33.98,
+            "volume": 5395.011195,
+            "vwap": 33.9702,
+            "trades": 60
+          },
+          {
+            "timestamp": 1797954240000,
+            "open": 33.9816,
+            "high": 33.9816,
+            "low": 33.96,
+            "close": 33.96,
+            "volume": 1931,
+            "vwap": 33.9701,
+            "trades": 26
+          },
+          {
+            "timestamp": 1797954300000,
+            "open": 33.97,
+            "high": 33.99,
+            "low": 33.97,
+            "close": 33.98,
+            "volume": 16207.332,
+            "vwap": 33.983,
+            "trades": 187
+          },
+          {
+            "timestamp": 1797954360000,
+            "open": 33.98,
+            "high": 33.98,
+            "low": 33.95,
+            "close": 33.9527,
+            "volume": 3092.4032,
+            "vwap": 33.962,
+            "trades": 96
+          },
+          {
+            "timestamp": 1797954420000,
+            "open": 33.95,
+            "high": 33.97,
+            "low": 33.945,
+            "close": 33.965,
+            "volume": 9571,
+            "vwap": 33.9563,
+            "trades": 156
+          },
+          {
+            "timestamp": 1797954480000,
+            "open": 33.96,
+            "high": 33.98,
+            "low": 33.95,
+            "close": 33.97,
+            "volume": 7582.51829,
+            "vwap": 33.9618,
+            "trades": 148
+          },
+          {
+            "timestamp": 1797954540000,
+            "open": 33.98,
+            "high": 33.9866,
+            "low": 33.98,
+            "close": 33.98,
+            "volume": 1659,
+            "vwap": 33.9788,
+            "trades": 39
+          },
+          {
+            "timestamp": 1797954600000,
+            "open": 33.98,
+            "high": 33.99,
+            "low": 33.95,
+            "close": 33.95,
+            "volume": 7608.109842,
+            "vwap": 33.9685,
+            "trades": 137
+          },
+          {
+            "timestamp": 1797954660000,
+            "open": 33.93,
+            "high": 33.96,
+            "low": 33.93,
+            "close": 33.95,
+            "volume": 9701,
+            "vwap": 33.9451,
+            "trades": 128
+          },
+          {
+            "timestamp": 1797954720000,
+            "open": 33.955,
+            "high": 33.96,
+            "low": 33.935,
+            "close": 33.935,
+            "volume": 7305.1805,
+            "vwap": 33.9513,
+            "trades": 115
+          },
+          {
+            "timestamp": 1797954780000,
+            "open": 33.935,
+            "high": 33.945,
+            "low": 33.935,
+            "close": 33.94,
+            "volume": 3187.03059,
+            "vwap": 33.9408,
+            "trades": 67
+          },
+          {
+            "timestamp": 1797954840000,
+            "open": 33.945,
+            "high": 33.95,
+            "low": 33.935,
+            "close": 33.935,
+            "volume": 6324,
+            "vwap": 33.9467,
+            "trades": 100
+          },
+          {
+            "timestamp": 1797954900000,
+            "open": 33.935,
+            "high": 33.935,
+            "low": 33.915,
+            "close": 33.925,
+            "volume": 6289,
+            "vwap": 33.9242,
+            "trades": 121
+          },
+          {
+            "timestamp": 1797954960000,
+            "open": 33.925,
+            "high": 33.96,
+            "low": 33.925,
+            "close": 33.945,
+            "volume": 5274,
+            "vwap": 33.9416,
+            "trades": 92
+          },
+          {
+            "timestamp": 1797955020000,
+            "open": 33.955,
+            "high": 33.955,
+            "low": 33.915,
+            "close": 33.92,
+            "volume": 6470,
+            "vwap": 33.9326,
+            "trades": 151
+          },
+          {
+            "timestamp": 1797955080000,
+            "open": 33.92,
+            "high": 33.935,
+            "low": 33.915,
+            "close": 33.93,
+            "volume": 8268.23577,
+            "vwap": 33.9248,
+            "trades": 151
+          },
+          {
+            "timestamp": 1797955140000,
+            "open": 33.925,
+            "high": 33.95,
+            "low": 33.89,
+            "close": 33.89,
+            "volume": 8674.556,
+            "vwap": 33.9252,
+            "trades": 155
+          },
+          {
+            "timestamp": 1797955200000,
+            "open": 33.89,
+            "high": 33.91,
+            "low": 33.88,
+            "close": 33.88,
+            "volume": 13183,
+            "vwap": 33.9,
+            "trades": 170
+          },
+          {
+            "timestamp": 1797955260000,
+            "open": 33.8918,
+            "high": 33.8943,
+            "low": 33.87,
+            "close": 33.875,
+            "volume": 3763.1692,
+            "vwap": 33.8829,
+            "trades": 64
+          },
+          {
+            "timestamp": 1797955320000,
+            "open": 33.87,
+            "high": 33.87,
+            "low": 33.82,
+            "close": 33.82,
+            "volume": 4269.118097,
+            "vwap": 33.857,
+            "trades": 71
+          },
+          {
+            "timestamp": 1797955380000,
+            "open": 33.825,
+            "high": 33.84,
+            "low": 33.825,
+            "close": 33.84,
+            "volume": 4120,
+            "vwap": 33.8421,
+            "trades": 56
+          },
+          {
+            "timestamp": 1797955440000,
+            "open": 33.845,
+            "high": 33.87,
+            "low": 33.845,
+            "close": 33.865,
+            "volume": 8393,
+            "vwap": 33.8558,
+            "trades": 98
+          },
+          {
+            "timestamp": 1797955500000,
+            "open": 33.865,
+            "high": 33.875,
+            "low": 33.85,
+            "close": 33.86,
+            "volume": 5769.147623,
+            "vwap": 33.8641,
+            "trades": 82
+          },
+          {
+            "timestamp": 1797955560000,
+            "open": 33.86,
+            "high": 33.87,
+            "low": 33.85,
+            "close": 33.87,
+            "volume": 2953,
+            "vwap": 33.8638,
+            "trades": 41
+          },
+          {
+            "timestamp": 1797955620000,
+            "open": 33.875,
+            "high": 33.88,
+            "low": 33.87,
+            "close": 33.87,
+            "volume": 4115.047,
+            "vwap": 33.8761,
+            "trades": 63
+          },
+          {
+            "timestamp": 1797955680000,
+            "open": 33.88,
+            "high": 33.905,
+            "low": 33.875,
+            "close": 33.905,
+            "volume": 5523,
+            "vwap": 33.8927,
+            "trades": 76
+          },
+          {
+            "timestamp": 1797955740000,
+            "open": 33.905,
+            "high": 33.91,
+            "low": 33.895,
+            "close": 33.905,
+            "volume": 3304.74655,
+            "vwap": 33.905,
+            "trades": 60
+          },
+          {
+            "timestamp": 1797955800000,
+            "open": 33.9,
+            "high": 33.905,
+            "low": 33.89,
+            "close": 33.9,
+            "volume": 2535.046581,
+            "vwap": 33.8965,
+            "trades": 58
+          },
+          {
+            "timestamp": 1797955860000,
+            "open": 33.89,
+            "high": 33.935,
+            "low": 33.885,
+            "close": 33.93,
+            "volume": 6811.31008,
+            "vwap": 33.9123,
+            "trades": 96
+          },
+          {
+            "timestamp": 1797955920000,
+            "open": 33.9289,
+            "high": 33.93,
+            "low": 33.905,
+            "close": 33.905,
+            "volume": 5333,
+            "vwap": 33.914,
+            "trades": 82
+          },
+          {
+            "timestamp": 1797955980000,
+            "open": 33.9,
+            "high": 33.905,
+            "low": 33.87,
+            "close": 33.89,
+            "volume": 10014,
+            "vwap": 33.89,
+            "trades": 165
+          },
+          {
+            "timestamp": 1797956040000,
+            "open": 33.885,
+            "high": 33.895,
+            "low": 33.87,
+            "close": 33.88,
+            "volume": 5128,
+            "vwap": 33.888,
+            "trades": 103
+          },
+          {
+            "timestamp": 1797956100000,
+            "open": 33.87,
+            "high": 33.875,
+            "low": 33.85,
+            "close": 33.85,
+            "volume": 9677.5,
+            "vwap": 33.8647,
+            "trades": 188
+          },
+          {
+            "timestamp": 1797956160000,
+            "open": 33.85,
+            "high": 33.89,
+            "low": 33.845,
+            "close": 33.875,
+            "volume": 12040.289654,
+            "vwap": 33.863,
+            "trades": 167
+          },
+          {
+            "timestamp": 1797956220000,
+            "open": 33.87,
+            "high": 33.87,
+            "low": 33.86,
+            "close": 33.865,
+            "volume": 3774.7656,
+            "vwap": 33.8668,
+            "trades": 36
+          },
+          {
+            "timestamp": 1797956280000,
+            "open": 33.86,
+            "high": 33.86,
+            "low": 33.83,
+            "close": 33.83,
+            "volume": 15559,
+            "vwap": 33.8461,
+            "trades": 174
+          },
+          {
+            "timestamp": 1797956340000,
+            "open": 33.83,
+            "high": 33.835,
+            "low": 33.79,
+            "close": 33.79,
+            "volume": 18010.63328,
+            "vwap": 33.8195,
+            "trades": 251
+          },
+          {
+            "timestamp": 1797956400000,
+            "open": 33.79,
+            "high": 33.79,
+            "low": 33.75,
+            "close": 33.7501,
+            "volume": 22062.089975,
+            "vwap": 33.7697,
+            "trades": 178
+          },
+          {
+            "timestamp": 1797956460000,
+            "open": 33.755,
+            "high": 33.755,
+            "low": 33.74,
+            "close": 33.74,
+            "volume": 3802,
+            "vwap": 33.7516,
+            "trades": 89
+          },
+          {
+            "timestamp": 1797956520000,
+            "open": 33.74,
+            "high": 33.76,
+            "low": 33.73,
+            "close": 33.75,
+            "volume": 8722,
+            "vwap": 33.7489,
+            "trades": 131
+          },
+          {
+            "timestamp": 1797956580000,
+            "open": 33.74,
+            "high": 33.74,
+            "low": 33.7,
+            "close": 33.7,
+            "volume": 6292,
+            "vwap": 33.7106,
+            "trades": 116
+          },
+          {
+            "timestamp": 1797956640000,
+            "open": 33.7051,
+            "high": 33.7051,
+            "low": 33.695,
+            "close": 33.705,
+            "volume": 3327,
+            "vwap": 33.7075,
+            "trades": 52
+          },
+          {
+            "timestamp": 1797956700000,
+            "open": 33.7,
+            "high": 33.73,
+            "low": 33.7,
+            "close": 33.73,
+            "volume": 9566.2947,
+            "vwap": 33.7069,
+            "trades": 153
+          },
+          {
+            "timestamp": 1797956760000,
+            "open": 33.73,
+            "high": 33.74,
+            "low": 33.725,
+            "close": 33.74,
+            "volume": 5424,
+            "vwap": 33.7359,
+            "trades": 77
+          },
+          {
+            "timestamp": 1797956820000,
+            "open": 33.745,
+            "high": 33.75,
+            "low": 33.745,
+            "close": 33.745,
+            "volume": 2307,
+            "vwap": 33.7471,
+            "trades": 39
+          },
+          {
+            "timestamp": 1797956880000,
+            "open": 33.74,
+            "high": 33.75,
+            "low": 33.735,
+            "close": 33.74,
+            "volume": 3645.80539,
+            "vwap": 33.7424,
+            "trades": 53
+          },
+          {
+            "timestamp": 1797956940000,
+            "open": 33.73,
+            "high": 33.75,
+            "low": 33.705,
+            "close": 33.74,
+            "volume": 21044,
+            "vwap": 33.7223,
+            "trades": 209
+          },
+          {
+            "timestamp": 1797957000000,
+            "open": 33.72,
+            "high": 33.8,
+            "low": 33.72,
+            "close": 33.8,
+            "volume": 42880,
+            "vwap": 33.7795,
+            "trades": 276
+          },
+          {
+            "timestamp": 1797957060000,
+            "open": 33.81,
+            "high": 33.82,
+            "low": 33.805,
+            "close": 33.82,
+            "volume": 5786.0887,
+            "vwap": 33.8085,
+            "trades": 69
+          },
+          {
+            "timestamp": 1797957120000,
+            "open": 33.81,
+            "high": 33.81,
+            "low": 33.78,
+            "close": 33.78,
+            "volume": 7373,
+            "vwap": 33.7944,
+            "trades": 98
+          },
+          {
+            "timestamp": 1797957180000,
+            "open": 33.77,
+            "high": 33.81,
+            "low": 33.77,
+            "close": 33.81,
+            "volume": 4126,
+            "vwap": 33.7862,
+            "trades": 80
+          },
+          {
+            "timestamp": 1797957240000,
+            "open": 33.82,
+            "high": 33.84,
+            "low": 33.8,
+            "close": 33.805,
+            "volume": 3294.205,
+            "vwap": 33.818,
+            "trades": 48
+          },
+          {
+            "timestamp": 1797957300000,
+            "open": 33.8176,
+            "high": 33.8176,
+            "low": 33.795,
+            "close": 33.795,
+            "volume": 6772,
+            "vwap": 33.7952,
+            "trades": 78
+          },
+          {
+            "timestamp": 1797957360000,
+            "open": 33.8,
+            "high": 33.835,
+            "low": 33.8,
+            "close": 33.815,
+            "volume": 5285.14777,
+            "vwap": 33.8145,
+            "trades": 74
+          },
+          {
+            "timestamp": 1797957420000,
+            "open": 33.82,
+            "high": 33.825,
+            "low": 33.815,
+            "close": 33.815,
+            "volume": 1612,
+            "vwap": 33.8189,
+            "trades": 52
+          },
+          {
+            "timestamp": 1797957480000,
+            "open": 33.82,
+            "high": 33.82,
+            "low": 33.815,
+            "close": 33.82,
+            "volume": 1961,
+            "vwap": 33.8157,
+            "trades": 48
+          },
+          {
+            "timestamp": 1797957540000,
+            "open": 33.825,
+            "high": 33.825,
+            "low": 33.82,
+            "close": 33.82,
+            "volume": 2214.147806,
+            "vwap": 33.8179,
+            "trades": 65
+          },
+          {
+            "timestamp": 1797957600000,
+            "open": 33.815,
+            "high": 33.815,
+            "low": 33.8,
+            "close": 33.8,
+            "volume": 4501,
+            "vwap": 33.8021,
+            "trades": 102
+          },
+          {
+            "timestamp": 1797957660000,
+            "open": 33.8,
+            "high": 33.8,
+            "low": 33.8,
+            "close": 33.8,
+            "volume": 6177,
+            "vwap": 33.8003,
+            "trades": 119
+          },
+          {
+            "timestamp": 1797957720000,
+            "open": 33.8,
+            "high": 33.81,
+            "low": 33.79,
+            "close": 33.79,
+            "volume": 6275.17748,
+            "vwap": 33.8005,
+            "trades": 105
+          },
+          {
+            "timestamp": 1797957780000,
+            "open": 33.79,
+            "high": 33.79,
+            "low": 33.775,
+            "close": 33.775,
+            "volume": 3427,
+            "vwap": 33.7875,
+            "trades": 67
+          },
+          {
+            "timestamp": 1797957840000,
+            "open": 33.78,
+            "high": 33.79,
+            "low": 33.78,
+            "close": 33.78,
+            "volume": 2042,
+            "vwap": 33.7826,
+            "trades": 51
+          },
+          {
+            "timestamp": 1797957900000,
+            "open": 33.765,
+            "high": 33.7679,
+            "low": 33.75,
+            "close": 33.75,
+            "volume": 2643,
+            "vwap": 33.7617,
+            "trades": 52
+          },
+          {
+            "timestamp": 1797957960000,
+            "open": 33.76,
+            "high": 33.765,
+            "low": 33.755,
+            "close": 33.755,
+            "volume": 2461,
+            "vwap": 33.7624,
+            "trades": 59
+          },
+          {
+            "timestamp": 1797958020000,
+            "open": 33.75,
+            "high": 33.755,
+            "low": 33.735,
+            "close": 33.735,
+            "volume": 17562.1578,
+            "vwap": 33.7472,
+            "trades": 199
+          },
+          {
+            "timestamp": 1797958080000,
+            "open": 33.73,
+            "high": 33.73,
+            "low": 33.7008,
+            "close": 33.705,
+            "volume": 3982.969,
+            "vwap": 33.7173,
+            "trades": 73
+          },
+          {
+            "timestamp": 1797958140000,
+            "open": 33.705,
+            "high": 33.72,
+            "low": 33.705,
+            "close": 33.72,
+            "volume": 5724.273,
+            "vwap": 33.7146,
+            "trades": 111
+          },
+          {
+            "timestamp": 1797958200000,
+            "open": 33.725,
+            "high": 33.73,
+            "low": 33.725,
+            "close": 33.73,
+            "volume": 3353.1482,
+            "vwap": 33.7317,
+            "trades": 64
+          },
+          {
+            "timestamp": 1797958260000,
+            "open": 33.73,
+            "high": 33.7394,
+            "low": 33.73,
+            "close": 33.7394,
+            "volume": 2535.32817,
+            "vwap": 33.733,
+            "trades": 47
+          },
+          {
+            "timestamp": 1797958320000,
+            "open": 33.735,
+            "high": 33.735,
+            "low": 33.695,
+            "close": 33.715,
+            "volume": 23102.444873,
+            "vwap": 33.7109,
+            "trades": 244
+          },
+          {
+            "timestamp": 1797958380000,
+            "open": 33.71,
+            "high": 33.71,
+            "low": 33.7,
+            "close": 33.71,
+            "volume": 6400,
+            "vwap": 33.7062,
+            "trades": 74
+          },
+          {
+            "timestamp": 1797958440000,
+            "open": 33.71,
+            "high": 33.72,
+            "low": 33.695,
+            "close": 33.695,
+            "volume": 10289,
+            "vwap": 33.7083,
+            "trades": 69
+          },
+          {
+            "timestamp": 1797958500000,
+            "open": 33.7,
+            "high": 33.715,
+            "low": 33.695,
+            "close": 33.715,
+            "volume": 3323,
+            "vwap": 33.7042,
+            "trades": 75
+          },
+          {
+            "timestamp": 1797958560000,
+            "open": 33.715,
+            "high": 33.73,
+            "low": 33.69,
+            "close": 33.695,
+            "volume": 4260.928675,
+            "vwap": 33.7127,
+            "trades": 103
+          },
+          {
+            "timestamp": 1797958620000,
+            "open": 33.7,
+            "high": 33.715,
+            "low": 33.7,
+            "close": 33.715,
+            "volume": 3215,
+            "vwap": 33.7071,
+            "trades": 60
+          },
+          {
+            "timestamp": 1797958680000,
+            "open": 33.715,
+            "high": 33.715,
+            "low": 33.705,
+            "close": 33.705,
+            "volume": 3258.419,
+            "vwap": 33.71,
+            "trades": 63
+          },
+          {
+            "timestamp": 1797958740000,
+            "open": 33.705,
+            "high": 33.705,
+            "low": 33.685,
+            "close": 33.685,
+            "volume": 2888.928675,
+            "vwap": 33.6986,
+            "trades": 71
+          },
+          {
+            "timestamp": 1797958800000,
+            "open": 33.685,
+            "high": 33.69,
+            "low": 33.67,
+            "close": 33.67,
+            "volume": 8874,
+            "vwap": 33.6836,
+            "trades": 137
+          },
+          {
+            "timestamp": 1797958860000,
+            "open": 33.665,
+            "high": 33.665,
+            "low": 33.645,
+            "close": 33.65,
+            "volume": 14361,
+            "vwap": 33.6487,
+            "trades": 73
+          },
+          {
+            "timestamp": 1797958920000,
+            "open": 33.645,
+            "high": 33.645,
+            "low": 33.635,
+            "close": 33.635,
+            "volume": 3534,
+            "vwap": 33.6399,
+            "trades": 50
+          },
+          {
+            "timestamp": 1797958980000,
+            "open": 33.635,
+            "high": 33.635,
+            "low": 33.6,
+            "close": 33.6,
+            "volume": 5383.148685,
+            "vwap": 33.6136,
+            "trades": 81
+          },
+          {
+            "timestamp": 1797959040000,
+            "open": 33.6,
+            "high": 33.6,
+            "low": 33.58,
+            "close": 33.59,
+            "volume": 3952.12575,
+            "vwap": 33.5925,
+            "trades": 80
+          },
+          {
+            "timestamp": 1797959100000,
+            "open": 33.58,
+            "high": 33.6,
+            "low": 33.58,
+            "close": 33.6,
+            "volume": 2191,
+            "vwap": 33.6113,
+            "trades": 44
+          },
+          {
+            "timestamp": 1797959160000,
+            "open": 33.595,
+            "high": 33.605,
+            "low": 33.595,
+            "close": 33.595,
+            "volume": 2752.463,
+            "vwap": 33.6027,
+            "trades": 51
+          },
+          {
+            "timestamp": 1797959220000,
+            "open": 33.595,
+            "high": 33.635,
+            "low": 33.595,
+            "close": 33.62,
+            "volume": 8227.05355,
+            "vwap": 33.6204,
+            "trades": 103
+          },
+          {
+            "timestamp": 1797959280000,
+            "open": 33.615,
+            "high": 33.625,
+            "low": 33.6,
+            "close": 33.61,
+            "volume": 25557.111051,
+            "vwap": 33.6076,
+            "trades": 157
+          },
+          {
+            "timestamp": 1797959340000,
+            "open": 33.605,
+            "high": 33.605,
+            "low": 33.6,
+            "close": 33.6,
+            "volume": 1796,
+            "vwap": 33.6055,
+            "trades": 30
+          },
+          {
+            "timestamp": 1797959400000,
+            "open": 33.605,
+            "high": 33.61,
+            "low": 33.56,
+            "close": 33.56,
+            "volume": 8230,
+            "vwap": 33.587,
+            "trades": 126
+          },
+          {
+            "timestamp": 1797959460000,
+            "open": 33.575,
+            "high": 33.575,
+            "low": 33.57,
+            "close": 33.575,
+            "volume": 1418.909583,
+            "vwap": 33.5738,
+            "trades": 26
+          },
+          {
+            "timestamp": 1797959520000,
+            "open": 33.57,
+            "high": 33.575,
+            "low": 33.56,
+            "close": 33.56,
+            "volume": 3815.087,
+            "vwap": 33.5681,
+            "trades": 68
+          },
+          {
+            "timestamp": 1797959580000,
+            "open": 33.565,
+            "high": 33.57,
+            "low": 33.555,
+            "close": 33.555,
+            "volume": 2579.99977,
+            "vwap": 33.5703,
+            "trades": 54
+          },
+          {
+            "timestamp": 1797959640000,
+            "open": 33.55,
+            "high": 33.5534,
+            "low": 33.53,
+            "close": 33.535,
+            "volume": 16013,
+            "vwap": 33.5353,
+            "trades": 119
+          },
+          {
+            "timestamp": 1797959700000,
+            "open": 33.53,
+            "high": 33.55,
+            "low": 33.525,
+            "close": 33.545,
+            "volume": 6097,
+            "vwap": 33.543,
+            "trades": 106
+          },
+          {
+            "timestamp": 1797959760000,
+            "open": 33.545,
+            "high": 33.545,
+            "low": 33.545,
+            "close": 33.545,
+            "volume": 3313,
+            "vwap": 33.5481,
+            "trades": 47
+          },
+          {
+            "timestamp": 1797959820000,
+            "open": 33.545,
+            "high": 33.555,
+            "low": 33.525,
+            "close": 33.535,
+            "volume": 7279,
+            "vwap": 33.5444,
+            "trades": 129
+          },
+          {
+            "timestamp": 1797959880000,
+            "open": 33.535,
+            "high": 33.545,
+            "low": 33.53,
+            "close": 33.535,
+            "volume": 8797.458146,
+            "vwap": 33.5391,
+            "trades": 128
+          },
+          {
+            "timestamp": 1797959940000,
+            "open": 33.54,
+            "high": 33.545,
+            "low": 33.53,
+            "close": 33.545,
+            "volume": 10901,
+            "vwap": 33.5387,
+            "trades": 94
+          },
+          {
+            "timestamp": 1797960000000,
+            "open": 33.545,
+            "high": 33.5571,
+            "low": 33.545,
+            "close": 33.545,
+            "volume": 4118,
+            "vwap": 33.5479,
+            "trades": 74
+          },
+          {
+            "timestamp": 1797960060000,
+            "open": 33.545,
+            "high": 33.5599,
+            "low": 33.545,
+            "close": 33.5599,
+            "volume": 3539.14904,
+            "vwap": 33.5485,
+            "trades": 58
+          },
+          {
+            "timestamp": 1797960120000,
+            "open": 33.55,
+            "high": 33.565,
+            "low": 33.55,
+            "close": 33.565,
+            "volume": 3844,
+            "vwap": 33.5588,
+            "trades": 78
+          },
+          {
+            "timestamp": 1797960180000,
+            "open": 33.56,
+            "high": 33.565,
+            "low": 33.545,
+            "close": 33.565,
+            "volume": 12060.147826,
+            "vwap": 33.5543,
+            "trades": 168
+          },
+          {
+            "timestamp": 1797960240000,
+            "open": 33.56,
+            "high": 33.56,
+            "low": 33.55,
+            "close": 33.555,
+            "volume": 6765.19768,
+            "vwap": 33.5573,
+            "trades": 102
+          },
+          {
+            "timestamp": 1797960300000,
+            "open": 33.5599,
+            "high": 33.595,
+            "low": 33.545,
+            "close": 33.595,
+            "volume": 16298.085821,
+            "vwap": 33.5644,
+            "trades": 150
+          },
+          {
+            "timestamp": 1797960360000,
+            "open": 33.6,
+            "high": 33.635,
+            "low": 33.6,
+            "close": 33.63,
+            "volume": 13634,
+            "vwap": 33.6099,
+            "trades": 172
+          },
+          {
+            "timestamp": 1797960420000,
+            "open": 33.625,
+            "high": 33.635,
+            "low": 33.62,
+            "close": 33.62,
+            "volume": 4567,
+            "vwap": 33.6275,
+            "trades": 72
+          },
+          {
+            "timestamp": 1797960480000,
+            "open": 33.625,
+            "high": 33.635,
+            "low": 33.605,
+            "close": 33.605,
+            "volume": 7428,
+            "vwap": 33.6212,
+            "trades": 90
+          },
+          {
+            "timestamp": 1797960540000,
+            "open": 33.605,
+            "high": 33.62,
+            "low": 33.57,
+            "close": 33.62,
+            "volume": 13678.522,
+            "vwap": 33.5982,
+            "trades": 182
+          },
+          {
+            "timestamp": 1797960600000,
+            "open": 33.62,
+            "high": 33.62,
+            "low": 33.54,
+            "close": 33.58,
+            "volume": 21152,
+            "vwap": 33.5749,
+            "trades": 245
+          },
+          {
+            "timestamp": 1797960660000,
+            "open": 33.57,
+            "high": 33.595,
+            "low": 33.56,
+            "close": 33.57,
+            "volume": 7452,
+            "vwap": 33.5765,
+            "trades": 91
+          },
+          {
+            "timestamp": 1797960720000,
+            "open": 33.56,
+            "high": 33.59,
+            "low": 33.545,
+            "close": 33.59,
+            "volume": 18731,
+            "vwap": 33.559,
+            "trades": 133
+          },
+          {
+            "timestamp": 1797960780000,
+            "open": 33.585,
+            "high": 33.6,
+            "low": 33.585,
+            "close": 33.6,
+            "volume": 1979,
+            "vwap": 33.5899,
+            "trades": 31
+          },
+          {
+            "timestamp": 1797960840000,
+            "open": 33.61,
+            "high": 33.615,
+            "low": 33.605,
+            "close": 33.61,
+            "volume": 3551,
+            "vwap": 33.6095,
+            "trades": 48
+          },
+          {
+            "timestamp": 1797960900000,
+            "open": 33.6,
+            "high": 33.62,
+            "low": 33.6,
+            "close": 33.62,
+            "volume": 5454,
+            "vwap": 33.6113,
+            "trades": 65
+          },
+          {
+            "timestamp": 1797960960000,
+            "open": 33.62,
+            "high": 33.64,
+            "low": 33.61,
+            "close": 33.64,
+            "volume": 5650.1486,
+            "vwap": 33.6256,
+            "trades": 67
+          },
+          {
+            "timestamp": 1797961020000,
+            "open": 33.65,
+            "high": 33.655,
+            "low": 33.6312,
+            "close": 33.645,
+            "volume": 3060,
+            "vwap": 33.6426,
+            "trades": 48
+          },
+          {
+            "timestamp": 1797961080000,
+            "open": 33.645,
+            "high": 33.65,
+            "low": 33.645,
+            "close": 33.65,
+            "volume": 1321,
+            "vwap": 33.6403,
+            "trades": 31
+          },
+          {
+            "timestamp": 1797961140000,
+            "open": 33.64,
+            "high": 33.665,
+            "low": 33.6312,
+            "close": 33.66,
+            "volume": 5340.2047,
+            "vwap": 33.6486,
+            "trades": 95
+          },
+          {
+            "timestamp": 1797961200000,
+            "open": 33.655,
+            "high": 33.66,
+            "low": 33.655,
+            "close": 33.66,
+            "volume": 2211,
+            "vwap": 33.6478,
+            "trades": 50
+          },
+          {
+            "timestamp": 1797961260000,
+            "open": 33.665,
+            "high": 33.665,
+            "low": 33.6601,
+            "close": 33.665,
+            "volume": 5340,
+            "vwap": 33.6577,
+            "trades": 33
+          },
+          {
+            "timestamp": 1797961320000,
+            "open": 33.665,
+            "high": 33.665,
+            "low": 33.655,
+            "close": 33.66,
+            "volume": 4306.49,
+            "vwap": 33.6604,
+            "trades": 64
+          },
+          {
+            "timestamp": 1797961380000,
+            "open": 33.665,
+            "high": 33.675,
+            "low": 33.66,
+            "close": 33.673,
+            "volume": 4954.0297,
+            "vwap": 33.6623,
+            "trades": 94
+          },
+          {
+            "timestamp": 1797961440000,
+            "open": 33.68,
+            "high": 33.695,
+            "low": 33.68,
+            "close": 33.68,
+            "volume": 4437.711,
+            "vwap": 33.6832,
+            "trades": 80
+          },
+          {
+            "timestamp": 1797961500000,
+            "open": 33.68,
+            "high": 33.68,
+            "low": 33.68,
+            "close": 33.68,
+            "volume": 2786,
+            "vwap": 33.6788,
+            "trades": 35
+          },
+          {
+            "timestamp": 1797961560000,
+            "open": 33.675,
+            "high": 33.675,
+            "low": 33.673874,
+            "close": 33.675,
+            "volume": 2396.7498,
+            "vwap": 33.6692,
+            "trades": 32
+          },
+          {
+            "timestamp": 1797961620000,
+            "open": 33.68,
+            "high": 33.685,
+            "low": 33.66,
+            "close": 33.66,
+            "volume": 4756,
+            "vwap": 33.6769,
+            "trades": 78
+          },
+          {
+            "timestamp": 1797961680000,
+            "open": 33.66,
+            "high": 33.665,
+            "low": 33.66,
+            "close": 33.665,
+            "volume": 2945,
+            "vwap": 33.6623,
+            "trades": 58
+          },
+          {
+            "timestamp": 1797961740000,
+            "open": 33.66,
+            "high": 33.665,
+            "low": 33.655,
+            "close": 33.6612,
+            "volume": 3077,
+            "vwap": 33.6617,
+            "trades": 56
+          },
+          {
+            "timestamp": 1797961800000,
+            "open": 33.67,
+            "high": 33.73,
+            "low": 33.67,
+            "close": 33.725912,
+            "volume": 19365,
+            "vwap": 33.7005,
+            "trades": 241
+          },
+          {
+            "timestamp": 1797961860000,
+            "open": 33.725,
+            "high": 33.73,
+            "low": 33.715,
+            "close": 33.725,
+            "volume": 13006,
+            "vwap": 33.7158,
+            "trades": 48
+          },
+          {
+            "timestamp": 1797961920000,
+            "open": 33.73,
+            "high": 33.73,
+            "low": 33.67,
+            "close": 33.67,
+            "volume": 8568,
+            "vwap": 33.7116,
+            "trades": 119
+          },
+          {
+            "timestamp": 1797961980000,
+            "open": 33.67,
+            "high": 33.67,
+            "low": 33.66,
+            "close": 33.665,
+            "volume": 962,
+            "vwap": 33.6683,
+            "trades": 21
+          },
+          {
+            "timestamp": 1797962040000,
+            "open": 33.665,
+            "high": 33.7,
+            "low": 33.665,
+            "close": 33.675,
+            "volume": 8044,
+            "vwap": 33.6817,
+            "trades": 90
+          },
+          {
+            "timestamp": 1797962100000,
+            "open": 33.675,
+            "high": 33.675,
+            "low": 33.655,
+            "close": 33.655,
+            "volume": 4523,
+            "vwap": 33.6682,
+            "trades": 58
+          },
+          {
+            "timestamp": 1797962160000,
+            "open": 33.655,
+            "high": 33.67,
+            "low": 33.65,
+            "close": 33.655,
+            "volume": 4466,
+            "vwap": 33.66,
+            "trades": 57
+          },
+          {
+            "timestamp": 1797962220000,
+            "open": 33.66,
+            "high": 33.66,
+            "low": 33.635,
+            "close": 33.635,
+            "volume": 4324,
+            "vwap": 33.664,
+            "trades": 51
+          },
+          {
+            "timestamp": 1797962280000,
+            "open": 33.64,
+            "high": 33.65,
+            "low": 33.64,
+            "close": 33.65,
+            "volume": 7174,
+            "vwap": 33.6489,
+            "trades": 97
+          },
+          {
+            "timestamp": 1797962340000,
+            "open": 33.65,
+            "high": 33.65,
+            "low": 33.64,
+            "close": 33.64,
+            "volume": 1362,
+            "vwap": 33.6553,
+            "trades": 22
+          },
+          {
+            "timestamp": 1797962400000,
+            "open": 33.64,
+            "high": 33.64,
+            "low": 33.63,
+            "close": 33.63,
+            "volume": 5297,
+            "vwap": 33.6387,
+            "trades": 91
+          },
+          {
+            "timestamp": 1797962460000,
+            "open": 33.625,
+            "high": 33.625,
+            "low": 33.615,
+            "close": 33.62,
+            "volume": 1522,
+            "vwap": 33.6235,
+            "trades": 32
+          },
+          {
+            "timestamp": 1797962520000,
+            "open": 33.62,
+            "high": 33.62,
+            "low": 33.6,
+            "close": 33.605,
+            "volume": 4866,
+            "vwap": 33.6127,
+            "trades": 50
+          },
+          {
+            "timestamp": 1797962580000,
+            "open": 33.605,
+            "high": 33.605,
+            "low": 33.595,
+            "close": 33.6,
+            "volume": 2260,
+            "vwap": 33.6038,
+            "trades": 44
+          },
+          {
+            "timestamp": 1797962640000,
+            "open": 33.61,
+            "high": 33.62,
+            "low": 33.59,
+            "close": 33.605,
+            "volume": 60837,
+            "vwap": 33.605,
+            "trades": 636
+          },
+          {
+            "timestamp": 1797962700000,
+            "open": 33.605,
+            "high": 33.61,
+            "low": 33.585,
+            "close": 33.6,
+            "volume": 18755,
+            "vwap": 33.5969,
+            "trades": 147
+          },
+          {
+            "timestamp": 1797962760000,
+            "open": 33.59,
+            "high": 33.65,
+            "low": 33.59,
+            "close": 33.63,
+            "volume": 14099.02976,
+            "vwap": 33.6281,
+            "trades": 164
+          },
+          {
+            "timestamp": 1797962820000,
+            "open": 33.64,
+            "high": 33.65,
+            "low": 33.635,
+            "close": 33.635,
+            "volume": 1686,
+            "vwap": 33.6336,
+            "trades": 35
+          },
+          {
+            "timestamp": 1797962880000,
+            "open": 33.63,
+            "high": 33.63,
+            "low": 33.62,
+            "close": 33.63,
+            "volume": 1626,
+            "vwap": 33.6265,
+            "trades": 25
+          },
+          {
+            "timestamp": 1797962940000,
+            "open": 33.625,
+            "high": 33.63,
+            "low": 33.62,
+            "close": 33.62,
+            "volume": 4584,
+            "vwap": 33.622,
+            "trades": 64
+          },
+          {
+            "timestamp": 1797963000000,
+            "open": 33.63,
+            "high": 33.63,
+            "low": 33.61,
+            "close": 33.61,
+            "volume": 4901,
+            "vwap": 33.6199,
+            "trades": 82
+          },
+          {
+            "timestamp": 1797963060000,
+            "open": 33.62,
+            "high": 33.625,
+            "low": 33.61,
+            "close": 33.61,
+            "volume": 1932,
+            "vwap": 33.6187,
+            "trades": 39
+          },
+          {
+            "timestamp": 1797963120000,
+            "open": 33.615,
+            "high": 33.615,
+            "low": 33.615,
+            "close": 33.615,
+            "volume": 548,
+            "vwap": 33.6164,
+            "trades": 16
+          },
+          {
+            "timestamp": 1797963180000,
+            "open": 33.615,
+            "high": 33.62,
+            "low": 33.59,
+            "close": 33.62,
+            "volume": 6190,
+            "vwap": 33.6081,
+            "trades": 97
+          },
+          {
+            "timestamp": 1797963240000,
+            "open": 33.63,
+            "high": 33.64,
+            "low": 33.625,
+            "close": 33.625,
+            "volume": 3399,
+            "vwap": 33.6337,
+            "trades": 73
+          },
+          {
+            "timestamp": 1797963300000,
+            "open": 33.62,
+            "high": 33.625,
+            "low": 33.61,
+            "close": 33.61,
+            "volume": 6731,
+            "vwap": 33.6208,
+            "trades": 91
+          },
+          {
+            "timestamp": 1797963360000,
+            "open": 33.62,
+            "high": 33.62,
+            "low": 33.615,
+            "close": 33.615,
+            "volume": 2167,
+            "vwap": 33.6183,
+            "trades": 27
+          },
+          {
+            "timestamp": 1797963420000,
+            "open": 33.62,
+            "high": 33.635,
+            "low": 33.62,
+            "close": 33.635,
+            "volume": 2263,
+            "vwap": 33.6265,
+            "trades": 47
+          },
+          {
+            "timestamp": 1797963480000,
+            "open": 33.64,
+            "high": 33.645,
+            "low": 33.625,
+            "close": 33.625,
+            "volume": 8396.03,
+            "vwap": 33.6364,
+            "trades": 114
+          },
+          {
+            "timestamp": 1797963540000,
+            "open": 33.625,
+            "high": 33.64,
+            "low": 33.625,
+            "close": 33.63,
+            "volume": 3750,
+            "vwap": 33.6329,
+            "trades": 53
+          },
+          {
+            "timestamp": 1797963600000,
+            "open": 33.635,
+            "high": 33.645,
+            "low": 33.63,
+            "close": 33.64,
+            "volume": 7347,
+            "vwap": 33.6356,
+            "trades": 105
+          },
+          {
+            "timestamp": 1797963660000,
+            "open": 33.63,
+            "high": 33.635,
+            "low": 33.63,
+            "close": 33.6301,
+            "volume": 960,
+            "vwap": 33.6318,
+            "trades": 18
+          },
+          {
+            "timestamp": 1797963720000,
+            "open": 33.63,
+            "high": 33.63,
+            "low": 33.625,
+            "close": 33.625,
+            "volume": 1491.869,
+            "vwap": 33.627,
+            "trades": 34
+          },
+          {
+            "timestamp": 1797963780000,
+            "open": 33.625,
+            "high": 33.625,
+            "low": 33.625,
+            "close": 33.625,
+            "volume": 1105,
+            "vwap": 33.6275,
+            "trades": 20
+          },
+          {
+            "timestamp": 1797963840000,
+            "open": 33.625,
+            "high": 33.625,
+            "low": 33.615,
+            "close": 33.615,
+            "volume": 6332,
+            "vwap": 33.6212,
+            "trades": 105
+          },
+          {
+            "timestamp": 1797963900000,
+            "open": 33.62,
+            "high": 33.62,
+            "low": 33.61,
+            "close": 33.62,
+            "volume": 6052,
+            "vwap": 33.6155,
+            "trades": 100
+          },
+          {
+            "timestamp": 1797963960000,
+            "open": 33.625,
+            "high": 33.625,
+            "low": 33.615,
+            "close": 33.615,
+            "volume": 2460.99977,
+            "vwap": 33.6232,
+            "trades": 40
+          },
+          {
+            "timestamp": 1797964020000,
+            "open": 33.615,
+            "high": 33.62,
+            "low": 33.61,
+            "close": 33.615,
+            "volume": 4251,
+            "vwap": 33.6191,
+            "trades": 71
+          },
+          {
+            "timestamp": 1797964080000,
+            "open": 33.62,
+            "high": 33.625,
+            "low": 33.62,
+            "close": 33.625,
+            "volume": 2039,
+            "vwap": 33.6215,
+            "trades": 31
+          },
+          {
+            "timestamp": 1797964140000,
+            "open": 33.63,
+            "high": 33.645,
+            "low": 33.63,
+            "close": 33.63,
+            "volume": 6234,
+            "vwap": 33.636,
+            "trades": 87
+          },
+          {
+            "timestamp": 1797964200000,
+            "open": 33.64,
+            "high": 33.66,
+            "low": 33.64,
+            "close": 33.655,
+            "volume": 7754.596804,
+            "vwap": 33.6476,
+            "trades": 121
+          },
+          {
+            "timestamp": 1797964260000,
+            "open": 33.66,
+            "high": 33.67,
+            "low": 33.65,
+            "close": 33.665,
+            "volume": 10555.455603,
+            "vwap": 33.6654,
+            "trades": 158
+          },
+          {
+            "timestamp": 1797964320000,
+            "open": 33.67,
+            "high": 33.67,
+            "low": 33.65,
+            "close": 33.65,
+            "volume": 4605.594022,
+            "vwap": 33.6601,
+            "trades": 84
+          },
+          {
+            "timestamp": 1797964380000,
+            "open": 33.645,
+            "high": 33.665,
+            "low": 33.645,
+            "close": 33.645,
+            "volume": 4599,
+            "vwap": 33.6552,
+            "trades": 69
+          },
+          {
+            "timestamp": 1797964440000,
+            "open": 33.64,
+            "high": 33.645,
+            "low": 33.635,
+            "close": 33.635,
+            "volume": 3019,
+            "vwap": 33.6421,
+            "trades": 60
+          },
+          {
+            "timestamp": 1797964500000,
+            "open": 33.635,
+            "high": 33.655,
+            "low": 33.635,
+            "close": 33.655,
+            "volume": 3776,
+            "vwap": 33.6448,
+            "trades": 57
+          },
+          {
+            "timestamp": 1797964560000,
+            "open": 33.66,
+            "high": 33.67,
+            "low": 33.655,
+            "close": 33.67,
+            "volume": 5673,
+            "vwap": 33.6622,
+            "trades": 84
+          },
+          {
+            "timestamp": 1797964620000,
+            "open": 33.68,
+            "high": 33.685,
+            "low": 33.675,
+            "close": 33.685,
+            "volume": 6706,
+            "vwap": 33.679,
+            "trades": 88
+          },
+          {
+            "timestamp": 1797964680000,
+            "open": 33.68,
+            "high": 33.69,
+            "low": 33.68,
+            "close": 33.685,
+            "volume": 4300,
+            "vwap": 33.6801,
+            "trades": 25
+          },
+          {
+            "timestamp": 1797964740000,
+            "open": 33.69,
+            "high": 33.695,
+            "low": 33.68,
+            "close": 33.685,
+            "volume": 4864,
+            "vwap": 33.6872,
+            "trades": 63
+          },
+          {
+            "timestamp": 1797964800000,
+            "open": 33.685,
+            "high": 33.685,
+            "low": 33.665,
+            "close": 33.665,
+            "volume": 4836,
+            "vwap": 33.675,
+            "trades": 87
+          },
+          {
+            "timestamp": 1797964860000,
+            "open": 33.665,
+            "high": 33.675,
+            "low": 33.665,
+            "close": 33.665,
+            "volume": 3232,
+            "vwap": 33.6699,
+            "trades": 52
+          },
+          {
+            "timestamp": 1797964920000,
+            "open": 33.665,
+            "high": 33.68,
+            "low": 33.665,
+            "close": 33.665,
+            "volume": 3597.35,
+            "vwap": 33.6707,
+            "trades": 59
+          },
+          {
+            "timestamp": 1797964980000,
+            "open": 33.665,
+            "high": 33.675,
+            "low": 33.6639,
+            "close": 33.675,
+            "volume": 5754,
+            "vwap": 33.6663,
+            "trades": 48
+          },
+          {
+            "timestamp": 1797965040000,
+            "open": 33.68,
+            "high": 33.685,
+            "low": 33.665,
+            "close": 33.67,
+            "volume": 5125,
+            "vwap": 33.6744,
+            "trades": 80
+          },
+          {
+            "timestamp": 1797965100000,
+            "open": 33.665,
+            "high": 33.675,
+            "low": 33.66,
+            "close": 33.675,
+            "volume": 3805.4431,
+            "vwap": 33.6683,
+            "trades": 49
+          },
+          {
+            "timestamp": 1797965160000,
+            "open": 33.68,
+            "high": 33.685,
+            "low": 33.68,
+            "close": 33.685,
+            "volume": 3024,
+            "vwap": 33.6791,
+            "trades": 36
+          },
+          {
+            "timestamp": 1797965220000,
+            "open": 33.685,
+            "high": 33.69,
+            "low": 33.685,
+            "close": 33.69,
+            "volume": 2037,
+            "vwap": 33.6878,
+            "trades": 45
+          },
+          {
+            "timestamp": 1797965280000,
+            "open": 33.69,
+            "high": 33.705,
+            "low": 33.685,
+            "close": 33.705,
+            "volume": 6055,
+            "vwap": 33.6933,
+            "trades": 83
+          },
+          {
+            "timestamp": 1797965340000,
+            "open": 33.705,
+            "high": 33.715,
+            "low": 33.705,
+            "close": 33.71,
+            "volume": 7027,
+            "vwap": 33.7056,
+            "trades": 88
+          },
+          {
+            "timestamp": 1797965400000,
+            "open": 33.71,
+            "high": 33.715,
+            "low": 33.7,
+            "close": 33.705,
+            "volume": 3007.048,
+            "vwap": 33.7065,
+            "trades": 62
+          },
+          {
+            "timestamp": 1797965460000,
+            "open": 33.7008,
+            "high": 33.725,
+            "low": 33.7008,
+            "close": 33.725,
+            "volume": 3218,
+            "vwap": 33.7106,
+            "trades": 53
+          },
+          {
+            "timestamp": 1797965520000,
+            "open": 33.725,
+            "high": 33.7275,
+            "low": 33.7112,
+            "close": 33.7112,
+            "volume": 4105.032,
+            "vwap": 33.7183,
+            "trades": 65
+          },
+          {
+            "timestamp": 1797965580000,
+            "open": 33.715,
+            "high": 33.715,
+            "low": 33.715,
+            "close": 33.715,
+            "volume": 1513,
+            "vwap": 33.7109,
+            "trades": 40
+          },
+          {
+            "timestamp": 1797965640000,
+            "open": 33.715,
+            "high": 33.72,
+            "low": 33.7,
+            "close": 33.705,
+            "volume": 8965,
+            "vwap": 33.7114,
+            "trades": 114
+          },
+          {
+            "timestamp": 1797965700000,
+            "open": 33.7,
+            "high": 33.705,
+            "low": 33.695,
+            "close": 33.705,
+            "volume": 3390,
+            "vwap": 33.7017,
+            "trades": 69
+          },
+          {
+            "timestamp": 1797965760000,
+            "open": 33.705,
+            "high": 33.7113,
+            "low": 33.705,
+            "close": 33.7113,
+            "volume": 3606.02586,
+            "vwap": 33.7078,
+            "trades": 62
+          },
+          {
+            "timestamp": 1797965820000,
+            "open": 33.715,
+            "high": 33.72,
+            "low": 33.7,
+            "close": 33.7,
+            "volume": 7904,
+            "vwap": 33.705,
+            "trades": 69
+          },
+          {
+            "timestamp": 1797965880000,
+            "open": 33.7,
+            "high": 33.705,
+            "low": 33.7,
+            "close": 33.705,
+            "volume": 1163.80008,
+            "vwap": 33.7038,
+            "trades": 32
+          },
+          {
+            "timestamp": 1797965940000,
+            "open": 33.705,
+            "high": 33.709,
+            "low": 33.69,
+            "close": 33.6912,
+            "volume": 6434,
+            "vwap": 33.7024,
+            "trades": 89
+          },
+          {
+            "timestamp": 1797966000000,
+            "open": 33.6901,
+            "high": 33.705,
+            "low": 33.685,
+            "close": 33.705,
+            "volume": 6437,
+            "vwap": 33.6942,
+            "trades": 78
+          },
+          {
+            "timestamp": 1797966060000,
+            "open": 33.7,
+            "high": 33.705,
+            "low": 33.695,
+            "close": 33.7,
+            "volume": 3631,
+            "vwap": 33.7007,
+            "trades": 54
+          },
+          {
+            "timestamp": 1797966120000,
+            "open": 33.705,
+            "high": 33.71,
+            "low": 33.7,
+            "close": 33.7,
+            "volume": 2758,
+            "vwap": 33.7057,
+            "trades": 33
+          },
+          {
+            "timestamp": 1797966180000,
+            "open": 33.7,
+            "high": 33.71,
+            "low": 33.7,
+            "close": 33.705,
+            "volume": 5409.97807,
+            "vwap": 33.7088,
+            "trades": 89
+          },
+          {
+            "timestamp": 1797966240000,
+            "open": 33.7,
+            "high": 33.705,
+            "low": 33.695,
+            "close": 33.705,
+            "volume": 2577,
+            "vwap": 33.7003,
+            "trades": 49
+          },
+          {
+            "timestamp": 1797966300000,
+            "open": 33.705,
+            "high": 33.71,
+            "low": 33.69,
+            "close": 33.695,
+            "volume": 4250,
+            "vwap": 33.7011,
+            "trades": 62
+          },
+          {
+            "timestamp": 1797966360000,
+            "open": 33.69,
+            "high": 33.69,
+            "low": 33.665,
+            "close": 33.665,
+            "volume": 5179.31413,
+            "vwap": 33.6837,
+            "trades": 82
+          },
+          {
+            "timestamp": 1797966420000,
+            "open": 33.665,
+            "high": 33.67,
+            "low": 33.665,
+            "close": 33.665,
+            "volume": 2660.35642,
+            "vwap": 33.671,
+            "trades": 42
+          },
+          {
+            "timestamp": 1797966480000,
+            "open": 33.665,
+            "high": 33.72,
+            "low": 33.665,
+            "close": 33.715,
+            "volume": 12095,
+            "vwap": 33.6862,
+            "trades": 180
+          },
+          {
+            "timestamp": 1797966540000,
+            "open": 33.72,
+            "high": 33.735,
+            "low": 33.715,
+            "close": 33.735,
+            "volume": 8380,
+            "vwap": 33.7212,
+            "trades": 79
+          },
+          {
+            "timestamp": 1797966600000,
+            "open": 33.75,
+            "high": 33.76,
+            "low": 33.745,
+            "close": 33.745,
+            "volume": 7938,
+            "vwap": 33.7527,
+            "trades": 129
+          },
+          {
+            "timestamp": 1797966660000,
+            "open": 33.745,
+            "high": 33.745,
+            "low": 33.7412,
+            "close": 33.7412,
+            "volume": 850,
+            "vwap": 33.7329,
+            "trades": 21
+          },
+          {
+            "timestamp": 1797966720000,
+            "open": 33.75,
+            "high": 33.77,
+            "low": 33.75,
+            "close": 33.76,
+            "volume": 3797,
+            "vwap": 33.7504,
+            "trades": 63
+          },
+          {
+            "timestamp": 1797966780000,
+            "open": 33.765,
+            "high": 33.7698,
+            "low": 33.755,
+            "close": 33.76,
+            "volume": 2048,
+            "vwap": 33.758,
+            "trades": 40
+          },
+          {
+            "timestamp": 1797966840000,
+            "open": 33.755,
+            "high": 33.765,
+            "low": 33.755,
+            "close": 33.76,
+            "volume": 2890,
+            "vwap": 33.7567,
+            "trades": 42
+          },
+          {
+            "timestamp": 1797966900000,
+            "open": 33.765,
+            "high": 33.77,
+            "low": 33.7614,
+            "close": 33.77,
+            "volume": 5014.170751,
+            "vwap": 33.7629,
+            "trades": 75
+          },
+          {
+            "timestamp": 1797966960000,
+            "open": 33.77,
+            "high": 33.795,
+            "low": 33.765,
+            "close": 33.795,
+            "volume": 5365,
+            "vwap": 33.7778,
+            "trades": 83
+          },
+          {
+            "timestamp": 1797967020000,
+            "open": 33.8,
+            "high": 33.81,
+            "low": 33.79,
+            "close": 33.795,
+            "volume": 6118,
+            "vwap": 33.7976,
+            "trades": 85
+          },
+          {
+            "timestamp": 1797967080000,
+            "open": 33.795,
+            "high": 33.795,
+            "low": 33.785,
+            "close": 33.79,
+            "volume": 2137.02634,
+            "vwap": 33.7866,
+            "trades": 43
+          },
+          {
+            "timestamp": 1797967140000,
+            "open": 33.78,
+            "high": 33.78,
+            "low": 33.77,
+            "close": 33.77,
+            "volume": 1328,
+            "vwap": 33.7745,
+            "trades": 44
+          },
+          {
+            "timestamp": 1797967200000,
+            "open": 33.77,
+            "high": 33.775,
+            "low": 33.76,
+            "close": 33.775,
+            "volume": 4357.71,
+            "vwap": 33.7716,
+            "trades": 69
+          },
+          {
+            "timestamp": 1797967260000,
+            "open": 33.775,
+            "high": 33.785,
+            "low": 33.775,
+            "close": 33.785,
+            "volume": 4646,
+            "vwap": 33.7797,
+            "trades": 64
+          },
+          {
+            "timestamp": 1797967320000,
+            "open": 33.785,
+            "high": 33.8,
+            "low": 33.78,
+            "close": 33.8,
+            "volume": 4542,
+            "vwap": 33.7946,
+            "trades": 61
+          },
+          {
+            "timestamp": 1797967380000,
+            "open": 33.795,
+            "high": 33.805,
+            "low": 33.795,
+            "close": 33.795,
+            "volume": 3617,
+            "vwap": 33.7974,
+            "trades": 64
+          },
+          {
+            "timestamp": 1797967440000,
+            "open": 33.795,
+            "high": 33.815,
+            "low": 33.795,
+            "close": 33.8,
+            "volume": 7415,
+            "vwap": 33.8046,
+            "trades": 95
+          },
+          {
+            "timestamp": 1797967500000,
+            "open": 33.8,
+            "high": 33.825,
+            "low": 33.8,
+            "close": 33.815,
+            "volume": 4827,
+            "vwap": 33.8122,
+            "trades": 65
+          },
+          {
+            "timestamp": 1797967560000,
+            "open": 33.81,
+            "high": 33.815,
+            "low": 33.805,
+            "close": 33.815,
+            "volume": 2815.5,
+            "vwap": 33.8089,
+            "trades": 55
+          },
+          {
+            "timestamp": 1797967620000,
+            "open": 33.81,
+            "high": 33.81,
+            "low": 33.7901,
+            "close": 33.8,
+            "volume": 3387.49526,
+            "vwap": 33.801,
+            "trades": 68
+          },
+          {
+            "timestamp": 1797967680000,
+            "open": 33.81,
+            "high": 33.82,
+            "low": 33.805,
+            "close": 33.805,
+            "volume": 4827,
+            "vwap": 33.8091,
+            "trades": 97
+          },
+          {
+            "timestamp": 1797967740000,
+            "open": 33.81,
+            "high": 33.825,
+            "low": 33.81,
+            "close": 33.81,
+            "volume": 5329,
+            "vwap": 33.8146,
+            "trades": 91
+          },
+          {
+            "timestamp": 1797967800000,
+            "open": 33.8,
+            "high": 33.81,
+            "low": 33.795,
+            "close": 33.795,
+            "volume": 2020.63591,
+            "vwap": 33.8008,
+            "trades": 59
+          },
+          {
+            "timestamp": 1797967860000,
+            "open": 33.8,
+            "high": 33.81,
+            "low": 33.795,
+            "close": 33.795,
+            "volume": 5270,
+            "vwap": 33.804,
+            "trades": 65
+          },
+          {
+            "timestamp": 1797967920000,
+            "open": 33.8,
+            "high": 33.845,
+            "low": 33.8,
+            "close": 33.835,
+            "volume": 11842.22836,
+            "vwap": 33.8276,
+            "trades": 163
+          },
+          {
+            "timestamp": 1797967980000,
+            "open": 33.845,
+            "high": 33.86,
+            "low": 33.835,
+            "close": 33.84,
+            "volume": 7215,
+            "vwap": 33.8466,
+            "trades": 132
+          },
+          {
+            "timestamp": 1797968040000,
+            "open": 33.84,
+            "high": 33.84,
+            "low": 33.825,
+            "close": 33.83,
+            "volume": 4284,
+            "vwap": 33.8347,
+            "trades": 75
+          },
+          {
+            "timestamp": 1797968100000,
+            "open": 33.83,
+            "high": 33.83,
+            "low": 33.8203,
+            "close": 33.83,
+            "volume": 2670.23705,
+            "vwap": 33.8287,
+            "trades": 40
+          },
+          {
+            "timestamp": 1797968160000,
+            "open": 33.835,
+            "high": 33.85,
+            "low": 33.8312,
+            "close": 33.85,
+            "volume": 2568,
+            "vwap": 33.8381,
+            "trades": 42
+          },
+          {
+            "timestamp": 1797968220000,
+            "open": 33.84,
+            "high": 33.84,
+            "low": 33.82,
+            "close": 33.82,
+            "volume": 6311.21826,
+            "vwap": 33.8308,
+            "trades": 99
+          },
+          {
+            "timestamp": 1797968280000,
+            "open": 33.81,
+            "high": 33.815,
+            "low": 33.8,
+            "close": 33.805,
+            "volume": 3673,
+            "vwap": 33.8132,
+            "trades": 51
+          },
+          {
+            "timestamp": 1797968340000,
+            "open": 33.805,
+            "high": 33.82,
+            "low": 33.8,
+            "close": 33.815,
+            "volume": 7066,
+            "vwap": 33.8101,
+            "trades": 107
+          },
+          {
+            "timestamp": 1797968400000,
+            "open": 33.815,
+            "high": 33.815,
+            "low": 33.815,
+            "close": 33.815,
+            "volume": 2265.62107,
+            "vwap": 33.8193,
+            "trades": 47
+          },
+          {
+            "timestamp": 1797968460000,
+            "open": 33.815,
+            "high": 33.815,
+            "low": 33.815,
+            "close": 33.815,
+            "volume": 1637,
+            "vwap": 33.817,
+            "trades": 39
+          },
+          {
+            "timestamp": 1797968520000,
+            "open": 33.815,
+            "high": 33.84,
+            "low": 33.815,
+            "close": 33.83,
+            "volume": 11212,
+            "vwap": 33.8282,
+            "trades": 187
+          },
+          {
+            "timestamp": 1797968580000,
+            "open": 33.825,
+            "high": 33.825,
+            "low": 33.8213,
+            "close": 33.825,
+            "volume": 1113,
+            "vwap": 33.8242,
+            "trades": 38
+          },
+          {
+            "timestamp": 1797968640000,
+            "open": 33.825,
+            "high": 33.825,
+            "low": 33.82,
+            "close": 33.82,
+            "volume": 3662,
+            "vwap": 33.8218,
+            "trades": 86
+          },
+          {
+            "timestamp": 1797968700000,
+            "open": 33.815,
+            "high": 33.83,
+            "low": 33.815,
+            "close": 33.83,
+            "volume": 4685,
+            "vwap": 33.8242,
+            "trades": 83
+          },
+          {
+            "timestamp": 1797968820000,
+            "open": 33.83,
+            "high": 33.83,
+            "low": 33.815,
+            "close": 33.815,
+            "volume": 6287,
+            "vwap": 33.8231,
+            "trades": 109
+          },
+          {
+            "timestamp": 1797968880000,
+            "open": 33.82,
+            "high": 33.825,
+            "low": 33.82,
+            "close": 33.825,
+            "volume": 2475,
+            "vwap": 33.823,
+            "trades": 45
+          },
+          {
+            "timestamp": 1797968940000,
+            "open": 33.82,
+            "high": 33.83,
+            "low": 33.82,
+            "close": 33.825,
+            "volume": 2077,
+            "vwap": 33.8254,
+            "trades": 41
+          },
+          {
+            "timestamp": 1797969000000,
+            "open": 33.825,
+            "high": 33.825,
+            "low": 33.815,
+            "close": 33.815,
+            "volume": 3499,
+            "vwap": 33.8213,
+            "trades": 72
+          },
+          {
+            "timestamp": 1797969060000,
+            "open": 33.82,
+            "high": 33.825,
+            "low": 33.81,
+            "close": 33.825,
+            "volume": 14077,
+            "vwap": 33.8169,
+            "trades": 225
+          },
+          {
+            "timestamp": 1797969120000,
+            "open": 33.825,
+            "high": 33.825,
+            "low": 33.815,
+            "close": 33.825,
+            "volume": 6016,
+            "vwap": 33.8204,
+            "trades": 85
+          },
+          {
+            "timestamp": 1797969180000,
+            "open": 33.825,
+            "high": 33.835,
+            "low": 33.825,
+            "close": 33.835,
+            "volume": 2725,
+            "vwap": 33.8266,
+            "trades": 57
+          },
+          {
+            "timestamp": 1797969240000,
+            "open": 33.835,
+            "high": 33.85,
+            "low": 33.835,
+            "close": 33.84,
+            "volume": 6884,
+            "vwap": 33.8404,
+            "trades": 105
+          },
+          {
+            "timestamp": 1797969300000,
+            "open": 33.845,
+            "high": 33.855,
+            "low": 33.845,
+            "close": 33.855,
+            "volume": 2760.15513,
+            "vwap": 33.8443,
+            "trades": 62
+          },
+          {
+            "timestamp": 1797969360000,
+            "open": 33.85,
+            "high": 33.865,
+            "low": 33.85,
+            "close": 33.865,
+            "volume": 2312,
+            "vwap": 33.8511,
+            "trades": 42
+          },
+          {
+            "timestamp": 1797969420000,
+            "open": 33.86,
+            "high": 33.86,
+            "low": 33.82,
+            "close": 33.8339,
+            "volume": 16590.225396,
+            "vwap": 33.8408,
+            "trades": 224
+          },
+          {
+            "timestamp": 1797969480000,
+            "open": 33.835,
+            "high": 33.835,
+            "low": 33.825,
+            "close": 33.825,
+            "volume": 3522,
+            "vwap": 33.833,
+            "trades": 62
+          },
+          {
+            "timestamp": 1797969540000,
+            "open": 33.8208,
+            "high": 33.84,
+            "low": 33.82,
+            "close": 33.835,
+            "volume": 10814,
+            "vwap": 33.8331,
+            "trades": 155
+          },
+          {
+            "timestamp": 1797969600000,
+            "open": 33.835,
+            "high": 33.835,
+            "low": 33.835,
+            "close": 33.835,
+            "volume": 3553,
+            "vwap": 33.8342,
+            "trades": 40
+          },
+          {
+            "timestamp": 1797969660000,
+            "open": 33.835,
+            "high": 33.845,
+            "low": 33.835,
+            "close": 33.84,
+            "volume": 1925,
+            "vwap": 33.8399,
+            "trades": 52
+          },
+          {
+            "timestamp": 1797969720000,
+            "open": 33.84,
+            "high": 33.845,
+            "low": 33.835,
+            "close": 33.845,
+            "volume": 11608.694399,
+            "vwap": 33.8383,
+            "trades": 128
+          },
+          {
+            "timestamp": 1797969780000,
+            "open": 33.845,
+            "high": 33.845,
+            "low": 33.84,
+            "close": 33.84,
+            "volume": 8849,
+            "vwap": 33.8414,
+            "trades": 127
+          },
+          {
+            "timestamp": 1797969840000,
+            "open": 33.8389,
+            "high": 33.8389,
+            "low": 33.82,
+            "close": 33.825,
+            "volume": 3521,
+            "vwap": 33.8315,
+            "trades": 67
+          },
+          {
+            "timestamp": 1797969900000,
+            "open": 33.83,
+            "high": 33.835,
+            "low": 33.82,
+            "close": 33.835,
+            "volume": 3993.32375,
+            "vwap": 33.831,
+            "trades": 70
+          },
+          {
+            "timestamp": 1797969960000,
+            "open": 33.83,
+            "high": 33.835,
+            "low": 33.821,
+            "close": 33.825,
+            "volume": 8548.4416,
+            "vwap": 33.8299,
+            "trades": 110
+          },
+          {
+            "timestamp": 1797970020000,
+            "open": 33.825,
+            "high": 33.835,
+            "low": 33.825,
+            "close": 33.83,
+            "volume": 5158,
+            "vwap": 33.8309,
+            "trades": 93
+          },
+          {
+            "timestamp": 1797970080000,
+            "open": 33.825,
+            "high": 33.84,
+            "low": 33.825,
+            "close": 33.83,
+            "volume": 10630.26005,
+            "vwap": 33.8306,
+            "trades": 132
+          },
+          {
+            "timestamp": 1797970140000,
+            "open": 33.84,
+            "high": 33.845,
+            "low": 33.84,
+            "close": 33.845,
+            "volume": 2649,
+            "vwap": 33.8392,
+            "trades": 54
+          },
+          {
+            "timestamp": 1797970200000,
+            "open": 33.845,
+            "high": 33.855,
+            "low": 33.845,
+            "close": 33.855,
+            "volume": 3894.846845,
+            "vwap": 33.8438,
+            "trades": 74
+          },
+          {
+            "timestamp": 1797970260000,
+            "open": 33.855,
+            "high": 33.875,
+            "low": 33.855,
+            "close": 33.87,
+            "volume": 8355,
+            "vwap": 33.8666,
+            "trades": 163
+          },
+          {
+            "timestamp": 1797970320000,
+            "open": 33.875,
+            "high": 33.9,
+            "low": 33.875,
+            "close": 33.88,
+            "volume": 12133.67947,
+            "vwap": 33.889,
+            "trades": 151
+          },
+          {
+            "timestamp": 1797970380000,
+            "open": 33.895,
+            "high": 33.915,
+            "low": 33.895,
+            "close": 33.915,
+            "volume": 4803,
+            "vwap": 33.8995,
+            "trades": 68
+          },
+          {
+            "timestamp": 1797970440000,
+            "open": 33.92,
+            "high": 33.94,
+            "low": 33.915,
+            "close": 33.915,
+            "volume": 8137.1883,
+            "vwap": 33.9194,
+            "trades": 119
+          },
+          {
+            "timestamp": 1797970500000,
+            "open": 33.915,
+            "high": 33.925,
+            "low": 33.9112,
+            "close": 33.915,
+            "volume": 3262,
+            "vwap": 33.9125,
+            "trades": 56
+          },
+          {
+            "timestamp": 1797970560000,
+            "open": 33.915,
+            "high": 33.915,
+            "low": 33.905,
+            "close": 33.905,
+            "volume": 4163.97361,
+            "vwap": 33.908,
+            "trades": 78
+          },
+          {
+            "timestamp": 1797970620000,
+            "open": 33.91,
+            "high": 33.92,
+            "low": 33.905,
+            "close": 33.92,
+            "volume": 5881,
+            "vwap": 33.9102,
+            "trades": 88
+          },
+          {
+            "timestamp": 1797970680000,
+            "open": 33.915,
+            "high": 33.915,
+            "low": 33.91,
+            "close": 33.91,
+            "volume": 2230,
+            "vwap": 33.9104,
+            "trades": 48
+          },
+          {
+            "timestamp": 1797970740000,
+            "open": 33.915,
+            "high": 33.915,
+            "low": 33.91,
+            "close": 33.915,
+            "volume": 3585,
+            "vwap": 33.9136,
+            "trades": 56
+          },
+          {
+            "timestamp": 1797970800000,
+            "open": 33.91,
+            "high": 33.91,
+            "low": 33.89,
+            "close": 33.9,
+            "volume": 11401.1593,
+            "vwap": 33.9018,
+            "trades": 165
+          },
+          {
+            "timestamp": 1797970860000,
+            "open": 33.905,
+            "high": 33.905,
+            "low": 33.895,
+            "close": 33.895,
+            "volume": 3501,
+            "vwap": 33.8993,
+            "trades": 68
+          },
+          {
+            "timestamp": 1797970920000,
+            "open": 33.895,
+            "high": 33.9,
+            "low": 33.88,
+            "close": 33.885,
+            "volume": 3935,
+            "vwap": 33.8921,
+            "trades": 76
+          },
+          {
+            "timestamp": 1797970980000,
+            "open": 33.885,
+            "high": 33.9,
+            "low": 33.88,
+            "close": 33.885,
+            "volume": 7860,
+            "vwap": 33.8926,
+            "trades": 112
+          },
+          {
+            "timestamp": 1797971040000,
+            "open": 33.885,
+            "high": 33.91,
+            "low": 33.885,
+            "close": 33.91,
+            "volume": 8945,
+            "vwap": 33.8976,
+            "trades": 135
+          },
+          {
+            "timestamp": 1797971100000,
+            "open": 33.905,
+            "high": 33.925,
+            "low": 33.905,
+            "close": 33.92,
+            "volume": 12689.0033,
+            "vwap": 33.9192,
+            "trades": 158
+          },
+          {
+            "timestamp": 1797971160000,
+            "open": 33.92,
+            "high": 33.92,
+            "low": 33.905,
+            "close": 33.91,
+            "volume": 6225.0402,
+            "vwap": 33.9097,
+            "trades": 120
+          },
+          {
+            "timestamp": 1797971220000,
+            "open": 33.905,
+            "high": 33.905,
+            "low": 33.885,
+            "close": 33.885,
+            "volume": 4623,
+            "vwap": 33.8977,
+            "trades": 77
+          },
+          {
+            "timestamp": 1797971280000,
+            "open": 33.885,
+            "high": 33.915,
+            "low": 33.885,
+            "close": 33.915,
+            "volume": 7289.95,
+            "vwap": 33.9009,
+            "trades": 122
+          },
+          {
+            "timestamp": 1797971340000,
+            "open": 33.92,
+            "high": 33.92,
+            "low": 33.91,
+            "close": 33.915,
+            "volume": 10612.73707,
+            "vwap": 33.9118,
+            "trades": 152
+          },
+          {
+            "timestamp": 1797971400000,
+            "open": 33.92,
+            "high": 33.94,
+            "low": 33.92,
+            "close": 33.935,
+            "volume": 12337,
+            "vwap": 33.9271,
+            "trades": 138
+          },
+          {
+            "timestamp": 1797971460000,
+            "open": 33.935,
+            "high": 33.935,
+            "low": 33.93,
+            "close": 33.935,
+            "volume": 7119.951718,
+            "vwap": 33.9324,
+            "trades": 76
+          },
+          {
+            "timestamp": 1797971520000,
+            "open": 33.935,
+            "high": 33.945,
+            "low": 33.9315,
+            "close": 33.935,
+            "volume": 7728.29465,
+            "vwap": 33.9381,
+            "trades": 114
+          },
+          {
+            "timestamp": 1797971580000,
+            "open": 33.935,
+            "high": 33.955,
+            "low": 33.935,
+            "close": 33.955,
+            "volume": 12706,
+            "vwap": 33.9411,
+            "trades": 126
+          },
+          {
+            "timestamp": 1797971640000,
+            "open": 33.955,
+            "high": 33.955,
+            "low": 33.89,
+            "close": 33.905,
+            "volume": 17761.95005,
+            "vwap": 33.9166,
+            "trades": 246
+          },
+          {
+            "timestamp": 1797971700000,
+            "open": 33.905,
+            "high": 33.915,
+            "low": 33.895,
+            "close": 33.905,
+            "volume": 17204,
+            "vwap": 33.9072,
+            "trades": 174
+          },
+          {
+            "timestamp": 1797971760000,
+            "open": 33.9,
+            "high": 33.9,
+            "low": 33.88,
+            "close": 33.885,
+            "volume": 9599.523,
+            "vwap": 33.8933,
+            "trades": 125
+          },
+          {
+            "timestamp": 1797971820000,
+            "open": 33.8851,
+            "high": 33.89,
+            "low": 33.885,
+            "close": 33.885,
+            "volume": 11601.95005,
+            "vwap": 33.8924,
+            "trades": 144
+          },
+          {
+            "timestamp": 1797971880000,
+            "open": 33.881,
+            "high": 33.89,
+            "low": 33.86,
+            "close": 33.86,
+            "volume": 11078,
+            "vwap": 33.8724,
+            "trades": 158
+          },
+          {
+            "timestamp": 1797971940000,
+            "open": 33.8688,
+            "high": 33.8688,
+            "low": 33.85,
+            "close": 33.855,
+            "volume": 9690.29526,
+            "vwap": 33.8596,
+            "trades": 131
+          },
+          {
+            "timestamp": 1797972000000,
+            "open": 33.8554,
+            "high": 33.875,
+            "low": 33.85,
+            "close": 33.865,
+            "volume": 18424.02953,
+            "vwap": 33.865,
+            "trades": 225
+          },
+          {
+            "timestamp": 1797972060000,
+            "open": 33.86,
+            "high": 33.865,
+            "low": 33.82,
+            "close": 33.86,
+            "volume": 17009,
+            "vwap": 33.8433,
+            "trades": 229
+          },
+          {
+            "timestamp": 1797972120000,
+            "open": 33.865,
+            "high": 33.865,
+            "low": 33.835,
+            "close": 33.845,
+            "volume": 25692.057611,
+            "vwap": 33.8464,
+            "trades": 266
+          },
+          {
+            "timestamp": 1797972180000,
+            "open": 33.845,
+            "high": 33.845,
+            "low": 33.825,
+            "close": 33.825,
+            "volume": 8018,
+            "vwap": 33.8364,
+            "trades": 118
+          },
+          {
+            "timestamp": 1797972240000,
+            "open": 33.825,
+            "high": 33.835,
+            "low": 33.815,
+            "close": 33.815,
+            "volume": 18820,
+            "vwap": 33.8285,
+            "trades": 218
+          },
+          {
+            "timestamp": 1797972300000,
+            "open": 33.815,
+            "high": 33.85,
+            "low": 33.815,
+            "close": 33.845,
+            "volume": 36953.65634,
+            "vwap": 33.8334,
+            "trades": 238
+          },
+          {
+            "timestamp": 1797972360000,
+            "open": 33.845,
+            "high": 33.855,
+            "low": 33.835,
+            "close": 33.85,
+            "volume": 13655.14772,
+            "vwap": 33.8417,
+            "trades": 207
+          },
+          {
+            "timestamp": 1797972420000,
+            "open": 33.84,
+            "high": 33.845,
+            "low": 33.825,
+            "close": 33.83,
+            "volume": 20616,
+            "vwap": 33.8363,
+            "trades": 268
+          },
+          {
+            "timestamp": 1797972480000,
+            "open": 33.83,
+            "high": 33.855,
+            "low": 33.83,
+            "close": 33.85,
+            "volume": 8135,
+            "vwap": 33.8438,
+            "trades": 133
+          },
+          {
+            "timestamp": 1797972540000,
+            "open": 33.86,
+            "high": 33.925,
+            "low": 33.8501,
+            "close": 33.87,
+            "volume": 33174.37923,
+            "vwap": 33.889,
+            "trades": 407
+          },
+          {
+            "timestamp": 1797972600000,
+            "open": 33.87,
+            "high": 33.91,
+            "low": 33.87,
+            "close": 33.895,
+            "volume": 16794,
+            "vwap": 33.8882,
+            "trades": 251
+          },
+          {
+            "timestamp": 1797972660000,
+            "open": 33.89,
+            "high": 33.895,
+            "low": 33.875,
+            "close": 33.875,
+            "volume": 17290,
+            "vwap": 33.8836,
+            "trades": 199
+          },
+          {
+            "timestamp": 1797972720000,
+            "open": 33.87,
+            "high": 33.87,
+            "low": 33.82,
+            "close": 33.835,
+            "volume": 35360,
+            "vwap": 33.8413,
+            "trades": 333
+          },
+          {
+            "timestamp": 1797972780000,
+            "open": 33.835,
+            "high": 33.84,
+            "low": 33.835,
+            "close": 33.835,
+            "volume": 7091,
+            "vwap": 33.8422,
+            "trades": 99
+          },
+          {
+            "timestamp": 1797972840000,
+            "open": 33.84,
+            "high": 33.845,
+            "low": 33.82,
+            "close": 33.83,
+            "volume": 55853.492595,
+            "vwap": 33.8341,
+            "trades": 503
+          },
+          {
+            "timestamp": 1797972900000,
+            "open": 33.83,
+            "high": 33.835,
+            "low": 33.81,
+            "close": 33.825,
+            "volume": 21161,
+            "vwap": 33.8266,
+            "trades": 311
+          },
+          {
+            "timestamp": 1797972960000,
+            "open": 33.825,
+            "high": 33.83,
+            "low": 33.79,
+            "close": 33.79,
+            "volume": 45464,
+            "vwap": 33.8084,
+            "trades": 518
+          },
+          {
+            "timestamp": 1797973020000,
+            "open": 33.79,
+            "high": 33.805,
+            "low": 33.79,
+            "close": 33.79,
+            "volume": 50699,
+            "vwap": 33.8022,
+            "trades": 521
+          },
+          {
+            "timestamp": 1797973080000,
+            "open": 33.795,
+            "high": 33.8099,
+            "low": 33.75,
+            "close": 33.755,
+            "volume": 84956.4406,
+            "vwap": 33.7836,
+            "trades": 869
+          },
+          {
+            "timestamp": 1797973140000,
+            "open": 33.755,
+            "high": 33.765,
+            "low": 33.72,
+            "close": 33.73,
+            "volume": 159575.325,
+            "vwap": 33.7502,
+            "trades": 1472
+          },
+          {
+            "timestamp": 1797973200000,
+            "open": 33.73,
+            "high": 33.73,
+            "low": 33.73,
+            "close": 33.73,
+            "volume": 22103.177113,
+            "vwap": 33.73,
+            "trades": 24
+          },
+          {
+            "timestamp": 1797977100000,
+            "open": 33.77,
+            "high": 33.77,
+            "low": 33.77,
+            "close": 33.77,
+            "volume": 500,
+            "vwap": 33.766,
+            "trades": 4
+          },
+          {
+            "timestamp": 1797982740000,
+            "open": 33.8,
+            "high": 33.8,
+            "low": 33.78,
+            "close": 33.78,
+            "volume": 2000,
+            "vwap": 33.7845,
+            "trades": 68
           }
         ]
       },
@@ -4042,14 +8032,14 @@
         "trades": []
       },
       "nbbo": {
-        "timestamp": 1797973200,
-        "current": 33.73,
-        "open": 33.32,
-        "high": 34.17,
-        "low": 33.045,
-        "prev_close": 32.76,
-        "change": 0.97,
-        "change_pct": 2.9609
+        "timestamp": 1798053768,
+        "current": 33.96,
+        "open": 33.6,
+        "high": 34.02,
+        "low": 33.48,
+        "prev_close": 33.73,
+        "change": 0.23,
+        "change_pct": 0.6819
       }
     }
   }
