@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-24T19:17:47.290593Z",
+  "last_updated": "2026-12-24T23:38:32.707173Z",
   "ticker": "AR",
   "stocks": {
     "AR": {
       "ohlcv": {
-        "open": 33.55,
-        "high": 34.09,
-        "low": 33.48,
-        "close": 34.06,
-        "volume": 3459594.0,
-        "vwap": 33.8809
+        "open": 33.94,
+        "high": 34.445,
+        "low": 33.815,
+        "close": 34.22,
+        "volume": 1359633.0,
+        "vwap": 34.1862
       },
       "minute_bars": {
         "total_bars": 799,
@@ -8012,14 +8012,14 @@
         "trades": []
       },
       "nbbo": {
-        "timestamp": 1798135800,
-        "current": 34.23,
-        "open": 33.96,
+        "timestamp": 1798146000,
+        "current": 34.22,
+        "open": 33.94,
         "high": 34.445,
         "low": 33.815,
         "prev_close": 34.06,
-        "change": 0.17,
-        "change_pct": 0.4991
+        "change": 0.16,
+        "change_pct": 0.4698
       }
     }
   }
