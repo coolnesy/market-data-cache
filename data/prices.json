@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T01:28:35.524806Z",
+  "last_updated": "2027-01-01T20:36:17.309263Z",
   "ticker": "AR",
   "stocks": {
     "AR": {
@@ -8,11 +8,11 @@
         "high": 33.67,
         "low": 33.15,
         "close": 33.41,
-        "volume": 3230098.0,
+        "volume": 3230097.0,
         "vwap": 33.366
       },
       "minute_bars": {
-        "total_bars": 790,
+        "total_bars": 791,
         "bars": [
           {
             "timestamp": 1798619400000,
@@ -3955,6 +3955,16 @@
             "trades": 31
           },
           {
+            "timestamp": 1798682400000,
+            "open": 33.28,
+            "high": 33.28,
+            "low": 33.03,
+            "close": 33.03,
+            "volume": 956,
+            "vwap": 33.1572,
+            "trades": 7
+          },
+          {
             "timestamp": 1798718820000,
             "open": 33.45,
             "high": 33.45,
@@ -7710,9 +7720,9 @@
             "high": 33.33,
             "low": 33.31,
             "close": 33.325,
-            "volume": 10408.554583,
+            "volume": 10407.595292,
             "vwap": 33.3196,
-            "trades": 143
+            "trades": 142
           },
           {
             "timestamp": 1798749780000,
@@ -7923,13 +7933,13 @@
       },
       "nbbo": {
         "timestamp": 1798750800,
-        "current": 33.41,
-        "open": 33.26,
+        "current": 33.42,
+        "open": 33.269999999999996,
         "high": 33.67,
         "low": 33.15,
         "prev_close": 33.12,
-        "change": 0.29,
-        "change_pct": 0.8756
+        "change": 0.3,
+        "change_pct": 0.9058
       }
     }
   }
